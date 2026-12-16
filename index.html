@@ -161,6 +161,48 @@
     .hero-actions .pill{flex:1 1 auto}
     .hero-phone{width:100%}
   }
+
+  /* collage hero */
+  .hero{position:relative;background:linear-gradient(180deg,#fdf3e6 0%,#fbe8ef 100%);color:var(--ink);overflow:hidden;min-height:0;display:block}
+  .hero::after{display:none}
+  .hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(18px,4vw,48px);align-items:center;padding-block:clamp(28px,5vw,64px)}
+  .hero .eyebrow{justify-content:flex-start;color:var(--ink-soft)}
+  .hero h1{color:var(--rose-deep);font-size:clamp(2.3rem,5.6vw,4rem);margin-block:12px 14px;max-width:14ch;text-shadow:none}
+  .hero h1 em{color:var(--rose)}
+  .hero p{color:#5f5245;max-width:40ch;font-size:clamp(.95rem,2.2vw,1.04rem);font-weight:400;text-shadow:none}
+  .hero-actions{margin-block-start:clamp(18px,3vw,26px)}
+  .hero .pill{border-color:var(--rose-deep);color:var(--rose-deep);background:transparent}
+  .hero .pill:hover{background:var(--rose-deep);color:#fff}
+  .hero .pill-solid{background:var(--rose);border-color:var(--rose);color:#fff}
+  .hero .pill-solid:hover{background:var(--rose-deep);border-color:var(--rose-deep)}
+  .hero-phone{color:var(--ink-soft)}
+  .collage{position:relative;aspect-ratio:1/1;min-height:320px}
+  .cl{position:absolute;margin:0;background:#fff;padding:8px;border-radius:6px;box-shadow:0 16px 34px -22px rgba(58,46,34,.55)}
+  .cl img{width:100%;height:100%;object-fit:cover;border-radius:3px}
+  .cl::before{content:"";position:absolute;inset-block-start:-11px;inset-inline-start:50%;transform:translateX(-50%) rotate(-3deg);width:62px;height:20px;background:rgba(232,163,61,.45);border-radius:2px}
+  .cl1{width:46%;height:56%;inset-block-start:2%;inset-inline-start:2%;transform:rotate(-6deg)}
+  .cl2{width:40%;height:46%;inset-block-start:0;inset-inline-end:4%;transform:rotate(5deg)}
+  .cl3{width:42%;height:48%;inset-block-end:4%;inset-inline-start:12%;transform:rotate(4deg)}
+  .cl4{width:38%;height:42%;inset-block-end:0;inset-inline-end:2%;transform:rotate(-5deg)}
+  .st{position:absolute;color:var(--mustard);font-size:clamp(20px,2.6vw,30px);line-height:1}
+  .st1{inset-block-start:44%;inset-inline-start:0}
+  .st2{inset-block-start:6%;inset-inline-start:52%;color:var(--rose)}
+  .st3{inset-block-end:8%;inset-inline-end:46%;color:var(--rose)}
+  .cl-badge{position:absolute;inset-block-start:38%;inset-inline-end:-2%;width:clamp(84px,10vw,112px);height:clamp(84px,10vw,112px);border-radius:50%;background:var(--rose);color:#fff;display:grid;place-content:center;text-align:center;font-family:Amiri,serif;font-size:clamp(.8rem,1.4vw,1rem);line-height:1.3;transform:rotate(8deg);box-shadow:0 14px 26px -16px rgba(168,20,92,.8);border:3px solid #fff}
+  @media(max-width:900px){
+    .hero-in{grid-template-columns:1fr}
+    .collage{order:-1;aspect-ratio:4/3.4;min-height:300px;margin-block-end:8px}
+    .hero .eyebrow,.hero h1,.hero p{max-width:none}
+  }
+
+  @media(max-width:560px){
+    .hero h1{font-size:clamp(1.95rem,8.6vw,2.6rem);max-width:100%}
+    .hero .eyebrow{font-size:10px;letter-spacing:.16em}
+    .hero-actions{gap:10px}
+    .hero-actions .pill{flex:1 1 100%}
+    .hero-phone{width:100%;text-align:center}
+    .collage{min-height:260px}
+  }
 </style>
 </head>
 <body id="top">
@@ -189,15 +231,26 @@
 </header>
 
 <section class="hero">
-  <img src="img/p-tee-model.webp" width="1100" height="1650" alt="تيشيرت مطبوع من لمة وورلد">
-  <div class="hero-in wrap">
-    <div class="eyebrow" data-en="Custom print · gifts · digital">طباعة مخصّصة · هدايا · حلول رقمية</div>
-    <h1 data-en-html="Your idea <em>starts</em> here">فكرتك <em>تبدأ</em> هنا</h1>
-    <p data-en="We print on clothes and mugs, make 3D pieces, and wrap gifts. Details that look like you, from the first piece to the last touch.">نطبع على الملابس والأكواب، نعمل المجسّمات، ونغلّف الهدايا. تفاصيل تشبهك من أول قطعة لآخر تفصيلة.</p>
-    <div class="hero-actions">
-      <a class="pill pill-solid" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%84%D9%85%D8%A9%20%D9%88%D9%88%D8%B1%D9%84%D8%AF." target="_blank" rel="noopener" data-en="Order on WhatsApp">اطلب على واتساب</a>
-      <a class="pill" href="#services" data-en="See services">شوف الخدمات</a>
-      <span class="hero-phone" dir="ltr">055 965 4906</span>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <div class="eyebrow" data-en="Custom print · gifts · digital">طباعة مخصّصة · هدايا · حلول رقمية</div>
+      <h1 data-en-html="Your idea <em>starts</em> here">فكرتك <em>تبدأ</em> هنا</h1>
+      <p data-en="We print on clothes and mugs, make 3D pieces, and wrap gifts. Details that look like you, from the first piece to the last touch.">نطبع على الملابس والأكواب، نعمل المجسّمات، ونغلّف الهدايا. تفاصيل تشبهك من أول قطعة لآخر تفصيلة.</p>
+      <div class="hero-actions">
+        <a class="pill pill-solid" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%84%D9%85%D8%A9%20%D9%88%D9%88%D8%B1%D9%84%D8%AF." target="_blank" rel="noopener" data-en="Order on WhatsApp">اطلب على واتساب</a>
+        <a class="pill" href="#services" data-en="See services">شوف الخدمات</a>
+        <span class="hero-phone" dir="ltr">055 965 4906</span>
+      </div>
+    </div>
+    <div class="collage" aria-hidden="true">
+      <figure class="cl cl1"><img src="img/prod-tee.webp" width="1200" height="1500" alt=""></figure>
+      <figure class="cl cl2"><img src="img/prod-mug.webp" width="1200" height="1500" alt=""></figure>
+      <figure class="cl cl3"><img src="img/prod-3d.webp" width="1200" height="1500" alt=""></figure>
+      <figure class="cl cl4"><img src="img/prod-gift.webp" width="1200" height="1500" alt=""></figure>
+      <span class="st st1">✦</span>
+      <span class="st st2">✦</span>
+      <span class="st st3">✦</span>
+      <span class="cl-badge">لمة وورلد</span>
     </div>
   </div>
 </section>
@@ -211,25 +264,25 @@
     </div>
     <div class="cards">
       <a class="card" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3.%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%82%D8%B7%D8%B9%D8%A9%20%D9%88%D8%A7%D9%84%D9%84%D9%88%D9%86%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85/%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA%3A%20___." target="_blank" rel="noopener">
-        <figure><img src="img/p-tee-black.webp" width="1100" height="1650" alt="تيشيرت أسود بطبعة" loading="lazy"></figure>
+        <figure><img src="img/prod-tee.webp" width="1100" height="1650" alt="تيشيرت أسود بطبعة" loading="lazy"></figure>
         <h3 data-en="Printing on clothes">طباعة على الملابس</h3>
         <p data-en="Tees, hoodies and custom pieces. Design, colour, size and quantity.">تيشيرتات، هوديز وقطع مخصّصة. التصميم واللون والمقاس والكمية.</p>
         <span class="pill" data-en="Order on WhatsApp">اطلب على واتساب</span>
       </a>
       <a class="card" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF.%20%D8%B3%D8%A3%D8%B1%D8%B3%D9%84%20%D8%B5%D9%88%D8%B1%D8%A9%20%D8%A3%D9%88%20%D9%85%D9%84%D9%81%20%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%D8%8C%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF%3A%20___%D8%8C%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___." target="_blank" rel="noopener">
-        <figure><img src="img/p-3d.webp" width="1100" height="1653" alt="طابعة ثلاثية الأبعاد تطبع مجسّماً" loading="lazy"></figure>
+        <figure><img src="img/prod-3d.webp" width="1100" height="1653" alt="طابعة ثلاثية الأبعاد تطبع مجسّماً" loading="lazy"></figure>
         <h3 data-en="3D printing">الطباعة ثلاثية الأبعاد</h3>
         <p data-en="Models and parts on demand. Send the file, dimensions and use.">مجسّمات وقطع حسب الطلب. أرسل الملف والأبعاد والاستخدام.</p>
         <span class="pill" data-en="Order on WhatsApp">اطلب على واتساب</span>
       </a>
       <a class="card" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%A3%D9%83%D9%88%D8%A7%D8%A8.%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%83%D9%88%D8%A8/%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D9%85%D9%88%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%3A%20___." target="_blank" rel="noopener">
-        <figure><img src="img/p-mug-enamel.webp" width="1000" height="1500" alt="كوب معدني أبيض" loading="lazy"></figure>
+        <figure><img src="img/prod-mug.webp" width="1000" height="1500" alt="كوب معدني أبيض" loading="lazy"></figure>
         <h3 data-en="Printing on mugs">طباعة على الأكواب</h3>
         <p data-en="Mugs with your design for people, occasions and gifts. Design and count.">أكواب بتصميمك للأفراد والمناسبات والهدايا. التصميم والعدد.</p>
         <span class="pill" data-en="Order on WhatsApp">اطلب على واتساب</span>
       </a>
       <a class="card" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A7%20%D9%88%D8%A7%D9%84%D8%AA%D8%BA%D9%84%D9%8A%D9%81.%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%3A%20___%D8%8C%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%87%D8%AF%D9%8A%D8%A9%20%D8%A3%D9%88%20%D8%A7%D9%84%D9%81%D9%83%D8%B1%D8%A9%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B9%D8%AF%3A%20___." target="_blank" rel="noopener">
-        <figure><img src="img/p-gift.webp" width="1100" height="733" alt="هدية مغلّفة بشريط" loading="lazy"></figure>
+        <figure><img src="img/prod-gift.webp" width="1100" height="733" alt="هدية مغلّفة بشريط" loading="lazy"></figure>
         <h3 data-en="Gifts and wrapping">الهدايا والتغليف</h3>
         <p data-en="Custom gifts and wrapping touches for your occasion. Idea, count and date.">هدايا مخصّصة ولمسات تغليف تناسب مناسبتك. الفكرة والكمية والموعد.</p>
         <span class="pill" data-en="Order on WhatsApp">اطلب على واتساب</span>
@@ -240,10 +293,10 @@
 </section>
 
 <div class="strip" id="work">
-  <figure><img src="img/p-hoodie.webp" width="1000" height="1334" alt="شخص بهودي مطبوع" loading="lazy"></figure>
-  <figure><img src="img/p-3d-mini.webp" width="1000" height="1500" alt="طابعة ثلاثية الأبعاد تطبع قطع صغيرة" loading="lazy"></figure>
-  <figure><img src="img/p-mug.webp" width="1100" height="1412" alt="كوب سيراميك أبيض" loading="lazy"></figure>
-  <figure><img src="img/p-gift.webp" width="1100" height="733" alt="هدية مغلّفة" loading="lazy"></figure>
+  <figure><img src="img/prod-hoodie.webp" width="1000" height="1334" alt="شخص بهودي مطبوع" loading="lazy"></figure>
+  <figure><img src="img/prod-3d.webp" width="1000" height="1500" alt="طابعة ثلاثية الأبعاد تطبع قطع صغيرة" loading="lazy"></figure>
+  <figure><img src="img/prod-mug.webp" width="1100" height="1412" alt="كوب سيراميك أبيض" loading="lazy"></figure>
+  <figure><img src="img/prod-gift.webp" width="1100" height="733" alt="هدية مغلّفة" loading="lazy"></figure>
 </div>
 <div class="wrap">
   <p class="strip-note" data-en="Some photos are illustrative samples; we confirm availability, material and feasibility before confirming an order.">بعض الصور نماذج توضيحية؛ نراجع التوفّر والخامة وإمكانية التنفيذ قبل تأكيد الطلب.</p>
@@ -261,8 +314,8 @@
       <a class="pill" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3.%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%82%D8%B7%D8%B9%D8%A9%20%D9%88%D8%A7%D9%84%D9%84%D9%88%D9%86%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85/%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA%3A%20___." target="_blank" rel="noopener" data-en="Order on WhatsApp">اطلب على واتساب</a>
     </div>
     <div class="shots">
-      <figure><img src="img/p-tee-black.webp" width="1100" height="1650" alt="تيشيرت أسود بطبعة" loading="lazy"></figure>
-      <figure><img src="img/p-hoodie.webp" width="1000" height="1334" alt="هودي مطبوع" loading="lazy"></figure>
+      <figure><img src="img/prod-tee.webp" width="1100" height="1650" alt="تيشيرت أسود بطبعة" loading="lazy"></figure>
+      <figure><img src="img/prod-hoodie.webp" width="1000" height="1334" alt="هودي مطبوع" loading="lazy"></figure>
     </div>
   </div>
 </section>
@@ -275,9 +328,8 @@
       <p data-en="Models and parts on demand. Send the file, the dimensions and what it is for, and we come back with the specs.">مجسّمات وقطع حسب الطلب. ابعت الملف والأبعاد والاستخدام، ونرجعلك بالمواصفات.</p>
       <a class="pill" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF.%20%D8%B3%D8%A3%D8%B1%D8%B3%D9%84%20%D8%B5%D9%88%D8%B1%D8%A9%20%D8%A3%D9%88%20%D9%85%D9%84%D9%81%20%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%D8%8C%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF%3A%20___%D8%8C%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___." target="_blank" rel="noopener" data-en="Order on WhatsApp">اطلب على واتساب</a>
     </div>
-    <div class="shots">
-      <figure><img src="img/p-3d.webp" width="1100" height="1653" alt="طابعة ثلاثية الأبعاد" loading="lazy"></figure>
-      <figure><img src="img/p-3d-mini.webp" width="1000" height="1500" alt="قطع مطبوعة ثلاثية الأبعاد" loading="lazy"></figure>
+    <div class="shots single">
+      <figure><img src="img/prod-3d.webp" width="1200" height="1500" alt="طابعة ثلاثية الأبعاد" loading="lazy"></figure>
     </div>
   </div>
 </section>
@@ -290,9 +342,8 @@
       <p data-en="Mugs with your design for one person, an occasion or a whole gift set. Tell us the design and the count.">أكواب بتصميمك لشخص واحد أو مناسبة أو طقم هدايا كامل. قولنا التصميم والعدد.</p>
       <a class="pill" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%A3%D9%83%D9%88%D8%A7%D8%A8.%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%83%D9%88%D8%A8/%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D9%85%D9%88%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%3A%20___." target="_blank" rel="noopener" data-en="Order on WhatsApp">اطلب على واتساب</a>
     </div>
-    <div class="shots">
-      <figure><img src="img/p-mug-enamel.webp" width="1000" height="1500" alt="كوب معدني" loading="lazy"></figure>
-      <figure><img src="img/p-mug.webp" width="1100" height="1412" alt="كوب سيراميك" loading="lazy"></figure>
+    <div class="shots single">
+      <figure><img src="img/prod-mug.webp" width="1200" height="1500" alt="كوب معدني" loading="lazy"></figure>
     </div>
   </div>
 </section>
@@ -306,7 +357,7 @@
       <a class="pill" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A7%20%D9%88%D8%A7%D9%84%D8%AA%D8%BA%D9%84%D9%8A%D9%81.%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%3A%20___%D8%8C%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%87%D8%AF%D9%8A%D8%A9%20%D8%A3%D9%88%20%D8%A7%D9%84%D9%81%D9%83%D8%B1%D8%A9%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B9%D8%AF%3A%20___." target="_blank" rel="noopener" data-en="Order on WhatsApp">اطلب على واتساب</a>
     </div>
     <div class="shots single">
-      <figure><img src="img/p-gift.webp" width="1100" height="733" alt="هدية مغلّفة" loading="lazy"></figure>
+      <figure><img src="img/prod-gift.webp" width="1100" height="733" alt="هدية مغلّفة" loading="lazy"></figure>
     </div>
   </div>
 </section>
