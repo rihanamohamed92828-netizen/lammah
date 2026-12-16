@@ -196,6 +196,16 @@ footer{background:var(--plum);color:#f7dfe9;margin-top:40px}
   body{padding-bottom:64px}
 }
 
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sitem{background:#fff8ee;border-radius:18px;padding:22px}
+.sitem .sn{font-family:var(--disp);font-size:15px;color:#b0762c}
+.sitem h3{margin:8px 0 6px;font-size:19px}
+.sitem p{margin:0;font-size:14px;line-height:1.7;color:#4a4038}
+.ctaband{background:linear-gradient(135deg,#0f3d5c,#1b6288 60%,#c8892b);border-radius:26px;padding:44px 30px;text-align:center;color:#fff}
+.ctaband h2{font-family:var(--disp);font-size:clamp(28px,4vw,44px);margin:0 0 10px}
+.ctaband p{margin:0 0 18px;font-size:15px;opacity:.95}
+.ctaband .btn{background:#fff;color:#0f3d5c}
+@media(max-width:760px){.sgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -325,23 +335,22 @@ footer{background:var(--plum);color:#f7dfe9;margin-top:40px}
     </div>
   </section>
 
-  <section class="sec faq reveal" id="faq">
-    <h2>الأسئلة الشائعة</h2>
-    <details class="qa"><summary>إزاي أطلب قطعة بتصميمي؟</summary><p>ابعت التصميم أو الفكرة على واتساب 055 965 4906، وبنرد عليك بالخامة والسعر ومدة التنفيذ قبل ما نبدأ.</p></details>
-    <details class="qa"><summary>الطباعة على الملابس بتستحمل الغسيل؟</summary><p>أيوه، بنستخدم طباعة بتستحمل الغسيل المتكرر. بننصح بالغسيل على درجة حرارة منخفضة ومن غير مبيّض.</p></details>
-    <details class="qa"><summary>بتعملوا كميات للمناسبات والشركات؟</summary><p>بنعمل كميات للهدايا والتوزيعات ومناسبات الشركات. ابعت العدد المطلوب والتاريخ على واتساب وبنرتب كل حاجة.</p></details>
-    <details class="qa"><summary>الشغل اليدوي متاح دايمًا؟</summary><p>القطع اليدوية بتتعمل واحدة واحدة، فالمدة بتختلف حسب القطعة. بنأكد لك المتاح والتاريخ على واتساب.</p></details>
+  <section class="sec" id="faq">
+    <div class="steps">
+      <div class="sec-h"><h2>إزاي تطلب</h2></div>
+      <div class="sgrid">
+        <div class="sitem"><span class="sn">01</span><h3>اختار الخدمة</h3><p>ملابس، أكواب، مجسمات، هدايا أو حلول رقمية.</p></div>
+        <div class="sitem"><span class="sn">02</span><h3>ابعت التفاصيل على واتساب</h3><p>التصميم أو الفكرة والعدد على 055 965 4906.</p></div>
+        <div class="sitem"><span class="sn">03</span><h3>رتّب معانا التسليم</h3><p>كل الترتيبات بتتم على واتساب.</p></div>
+      </div>
+    </div>
   </section>
 
-  <section class="sec reveal">
-    <div class="views">
-      <div class="sec-h"><h2>آراء العملاء</h2><a class="more" href="https://wa.me/966559654906">عرض الكل ←</a></div>
-      <div class="vgrid">
-        <div class="vcard"><div class="stars">★★★★★</div><p>التغليف يجنن والتفاصيل كلها مبهرة، والهدية عجبت الكل.</p><b>نورة</b></div>
-        <div class="vcard"><div class="stars">★★★★★</div><p>طلبت تيشيرتات لفريق العمل وطلعت أحلى من المتوقع.</p><b>عبدالله</b></div>
-        <div class="vcard"><div class="stars">★★★★★</div><p>الكوب مطبوع بنضافة والطباعة ثابتة بعد الغسيل.</p><b>سارة</b></div>
-      </div>
-      <div class="dots"><i class="on"></i><i></i></div>
+  <section class="sec">
+    <div class="ctaband">
+      <h2>الطلب كله على واتساب</h2>
+      <p>ابعت لنا اللي في دماغك على 055 965 4906 وبنكمّل من هناك.</p>
+      <a class="btn" href="https://wa.me/966559654906">افتح واتساب</a>
     </div>
   </section>
 </div>
@@ -355,7 +364,7 @@ footer{background:var(--plum);color:#f7dfe9;margin-top:40px}
       </div>
       <div><h4>الخدمات</h4><a href="#clothes">طباعة على الملابس</a><a href="#three">طباعة ثلاثية الأبعاد ومجسمات</a><a href="#mugs">طباعة على الأكواب</a></div>
       <div><h4>لمة</h4><a href="#gifts">هدايا وتغليف للمناسبات</a><a href="#gifts">حلول رقمية</a><a href="#hand">شغل يدوي</a></div>
-      <div><h4>تواصل</h4><a href="https://wa.me/966559654906">واتساب 055 965 4906</a><a href="#faq">سياسة الشحن</a><a href="#faq">الاستبدال والاسترجاع</a></div>
+      <div><h4>تواصل</h4><a href="https://wa.me/966559654906">واتساب 055 965 4906</a><a href="#hand">شغل يدوي</a><a href="#three">مجسمات</a></div>
     </div>
     <div class="copy"><span>© 2026 لمة وورلد</span><span>كل الطلبات بتتم على واتساب</span></div>
   </div>
