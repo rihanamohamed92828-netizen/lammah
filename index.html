@@ -2,401 +2,185 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>لمة وورلد — فكرتك تبدأ هنا</title>
-<meta name="description" content="لمة وورلد: طباعة على الملابس والأكواب، مجسّمات ثلاثية الأبعاد، هدايا وتغليف للمناسبات وحلول رقمية. الطلب على واتساب.">
-<meta name="theme-color" content="#111111">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لمة وورلد — طباعة على الملابس والأكواب والمجسّمات والهدايا</title>
+<meta name="description" content="لمة وورلد: طباعة على الملابس والأكواب، طباعة ثلاثية الأبعاد ومجسّمات، وهدايا وتغليف للمناسبات. الطلب على واتساب.">
+<meta name="theme-color" content="#fbf6ea">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Playfair+Display:wght@500;700&family=Cairo:wght@700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --cream:#fdf7e6;
-    --cream-2:#fffdf4;
-    --green:#e0247f;
-    --green-2:#b8136a;
-    --verm:#ff6fae;
-    --verm-2:#8e1257;
-    --kraft:#eea62c;
-    --ink:#8e1257;
-    --ink-soft:#9a5b80;
-    --rule:rgba(20,17,14,.16);
-    --shadow:0 26px 50px -28px rgba(9,20,16,.65);
-    --wrap:1200px;
+    --paper:#fbf6ea;
+    --paper-2:#fffdf6;
+    --ink:#3a2e22;
+    --ink-soft:#7a6a58;
+    --line:#e6dcc9;
+    --rose:#d81b7a;
+    --rose-deep:#a8145c;
+    --mustard:#e8a33d;
+    --tint-pink:#fbe3ec;
+    --tint-green:#e9f3e4;
+    --tint-blue:#e8eff6;
+    --tint-sand:#faf0d6;
+    --wrap:1240px;
+    --pad:clamp(56px,7vw,104px);
   }
   *,*::before,*::after{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-  body{margin:0;background:var(--cream);color:var(--ink);font-family:Amiri,"Times New Roman",serif;font-size:18px;line-height:1.75;overflow-x:hidden}
-  img{max-width:100%;height:auto;display:block}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Cairo,system-ui,sans-serif;font-size:16px;line-height:1.85;overflow-x:hidden}
+  img{display:block;max-width:100%;height:auto}
   a{color:inherit;text-decoration:none}
-  .wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:22px}
-  .hand{font-family:"Aref Ruqaa",serif}
-  .latin{font-family:"Playfair Display",serif;letter-spacing:.22em;text-transform:uppercase;font-size:.7rem}
-  .grain{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.2;mix-blend-mode:multiply;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
-  .hero::before,.hero::after,.torn::before,.cta::before,.tape,.stamp,.sticker,.shot::before,.card .tape{pointer-events:none}
+  h1,h2,h3{margin:0;font-family:Amiri,"Times New Roman",serif;font-weight:700;line-height:1.28}
+  p{margin:0}
+  .wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:clamp(18px,4vw,32px)}
+  .eyebrow{display:flex;align-items:center;justify-content:center;gap:10px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-soft);font-weight:600}
+  .eyebrow::before,.eyebrow::after{content:"✦";color:var(--rose);font-size:10px;letter-spacing:0}
+  .pill{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 26px;border-radius:999px;border:1px solid var(--ink);background:transparent;color:var(--ink);font-family:Cairo,sans-serif;font-size:14px;font-weight:600;letter-spacing:.02em;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+  .pill:hover{background:var(--ink);color:var(--paper)}
+  .pill-solid{background:var(--rose);border-color:var(--rose);color:#fff}
+  .pill-solid:hover{background:var(--rose-deep);border-color:var(--rose-deep);color:#fff}
+  .pill svg{width:16px;height:16px}
 
-  /* ---------- bar ---------- */
-  .bar{position:sticky;top:0;z-index:40;background:var(--green);color:var(--cream);border-bottom:1px solid rgba(244,235,219,.18)}
-  .bar-in{display:flex;align-items:center;gap:18px;min-height:70px}
-  .brand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:1.12rem;letter-spacing:0}
-  .brand svg{width:34px;height:34px;flex:none}
-  .bar nav{display:flex;gap:24px;margin-inline-start:auto;font-size:.98rem;color:rgba(244,235,219,.82)}
-  .bar nav a{border-bottom:1px solid transparent;padding-block:4px}
-  .bar nav a:hover{border-color:var(--verm);color:#fff}
-  .bar-tools{display:flex;align-items:center;gap:10px}
-  .lang{background:none;border:1px solid rgba(244,235,219,.5);color:var(--cream);font-family:Amiri,serif;font-size:.9rem;padding:4px 11px;border-radius:999px;cursor:pointer}
-  .lang:hover{background:var(--cream);color:var(--green)}
-  .wa-mini{display:inline-flex;align-items:center;gap:7px;background:var(--verm);color:#fff;border-radius:999px;padding:9px 16px;font-size:.92rem}
-  .wa-mini svg{width:16px;height:16px}
-  @media(max-width:880px){.bar nav{display:none}.bar-in{min-height:62px;gap:10px}.brand{font-size:1rem}}
-  @media(max-width:520px){.brand span{display:none}.wa-mini span{display:none}.wa-mini{padding:9px 11px}.bar-tools{margin-inline-start:auto}}
+  .announce{background:var(--paper-2);border-bottom:1px solid var(--line);text-align:center;font-size:12px;letter-spacing:.04em;color:var(--ink-soft);padding:9px 16px;position:relative}
+  .announce::before{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:5px;background:repeating-linear-gradient(135deg,var(--rose) 0 6px,var(--paper) 6px 12px)}
 
-  /* ---------- hero ---------- */
-  .hero{position:relative;background:var(--green);color:var(--cream);overflow:hidden;padding-block:clamp(30px,5vw,60px) clamp(34px,5vw,64px)}
-  .hero::before{content:"";position:absolute;inset-block-start:-30%;inset-inline-start:-10%;width:70vw;height:70vw;border-radius:50%;
-    background:radial-gradient(circle,rgba(214,0,110,.30),rgba(207,74,43,0) 62%)}
-  .hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(18px,3vw,44px);align-items:center}
-  .kicker{display:flex;align-items:center;gap:12px;margin:0 0 clamp(10px,2vw,18px)}
-  .kicker i{display:block;width:44px;height:2px;background:var(--verm)}
-  .kicker span{font-family:"Aref Ruqaa",serif;color:var(--kraft);font-size:1rem}
-  h1{font-size:clamp(3rem,9.4vw,7.6rem);line-height:.98;margin:0;font-weight:700;letter-spacing:-.025em}
-  h1 em{font-style:normal;color:var(--verm);font-family:"Aref Ruqaa",serif;display:inline-block;transform:rotate(-1.5deg)}
-  .hero p.lede{margin:clamp(16px,2.4vw,26px) 0 0;max-width:34ch;font-size:clamp(1rem,1.5vw,1.2rem);color:rgba(244,235,219,.86)}
-  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-block-start:clamp(20px,3vw,32px)}
-  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--verm);color:#fff;padding:15px 28px;border-radius:2px;font-size:1.05rem;
-    box-shadow:5px 5px 0 rgba(0,0,0,.9);transition:transform .16s,box-shadow .16s;border:0}
-  .btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 rgba(0,0,0,.9)}
-  .btn svg{width:19px;height:19px;flex:none}
-  .btn-ghost{background:var(--cream);color:#111;box-shadow:5px 5px 0 rgba(244,235,219,.22);border:1px solid var(--cream)}
-  .btn-ghost:hover{box-shadow:8px 8px 0 rgba(244,235,219,.3)}
-  .hero-phone{margin-block-start:clamp(16px,2.4vw,24px);font-family:"Playfair Display",serif;font-size:1.05rem;letter-spacing:.08em;color:var(--kraft);direction:ltr;unicode-bidi:isolate}
-  .hero-phone small{display:inline-block;margin-inline-start:10px;font-family:Amiri,serif;font-size:.86rem;letter-spacing:0;color:rgba(244,235,219,.65);direction:rtl}
+  header{position:sticky;top:0;z-index:40;background:rgba(251,246,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;gap:clamp(12px,3vw,40px);min-height:70px}
+  .brand{display:inline-flex;align-items:center;gap:9px;font-family:Amiri,serif;font-weight:700;font-size:1.18rem;letter-spacing:.01em;min-height:44px}
+  .brand svg{width:26px;height:26px;color:var(--rose)}
+  nav{display:flex;gap:26px;margin-inline-start:auto;font-size:14px}
+  nav a{padding-block:10px;color:var(--ink-soft);min-height:44px;display:inline-flex;align-items:center}
+  nav a:hover{color:var(--rose)}
+  .tools{display:flex;align-items:center;gap:10px;margin-inline-start:auto}
+  nav + .tools{margin-inline-start:0}
+  .lang{background:none;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;font-family:Cairo,sans-serif;font-size:12px;letter-spacing:.08em;min-height:38px;padding:0 13px;cursor:pointer}
+  .lang:hover{border-color:var(--ink);color:var(--ink)}
 
-  .hero-media{position:relative}
-  .hero-media .frame{position:relative;background:var(--cream-2);padding:12px;transform:rotate(-2.4deg);box-shadow:var(--shadow)}
-  .hero-media img{aspect-ratio:4/5;object-fit:cover;width:100%}
-  .hero-media .tape{position:absolute;inset-block-start:-16px;inset-inline-start:22px;width:120px;height:30px;background:rgba(200,164,122,.85);transform:rotate(-4deg);z-index:2}
-  .hero-media .tape.b{inset-block-start:auto;inset-block-end:-14px;inset-inline-start:auto;inset-inline-end:26px;width:96px;transform:rotate(5deg)}
-  .stamp{position:absolute;z-index:3;inset-block-start:-26px;inset-inline-start:-26px;width:118px;height:118px;border-radius:50%;
-    border:2px solid var(--cream);display:grid;place-content:center;text-align:center;color:var(--cream);background:var(--verm);
-    font-family:"Aref Ruqaa",serif;font-size:.86rem;line-height:1.3;transform:rotate(-12deg);box-shadow:0 12px 24px -14px rgba(0,0,0,.8)}
-  .sticker{position:absolute;z-index:3;color:var(--kraft)}
-  .st-star{inset-block-start:-34px;inset-inline-end:-6px;width:56px;transform:rotate(14deg)}
-  .st-spark{inset-block-end:16%;inset-inline-start:-34px;width:34px;color:var(--verm)}
-  @media(max-width:880px){
-    .hero-grid{grid-template-columns:1fr;gap:26px}
-    .hero-media{order:2;max-width:420px;margin-inline:auto}
-    .hero-media img{aspect-ratio:1/1}
-    .stamp{width:92px;height:92px;font-size:.74rem;inset-block-start:-14px;inset-inline-start:-12px}
-    h1{font-size:clamp(2.9rem,13vw,4.6rem)}
-  }
+  .hero{position:relative;min-height:min(88vh,720px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 8%}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(18,10,7,.92) 0%,rgba(18,10,7,.62) 34%,rgba(18,10,7,.18) 62%,rgba(18,10,7,.06) 82%)}
+  .hero-in{position:relative;z-index:2;width:100%;padding-block:clamp(34px,6vw,64px)}
+  .hero .eyebrow{justify-content:flex-start;color:rgba(255,255,255,.85)}
+  .hero .eyebrow::after{display:none}
+  .hero h1{font-size:clamp(2.4rem,6.2vw,4.3rem);margin-block:14px 12px;max-width:16ch;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+  .hero h1 em{font-style:normal;color:#ffd9ea}
+  .hero p{max-width:42ch;font-size:clamp(.95rem,2.4vw,1.06rem);color:rgba(255,255,255,.92);font-weight:300;text-shadow:0 1px 14px rgba(0,0,0,.45)}
+  .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-block-start:clamp(18px,3vw,26px)}
+  .hero .pill{border-color:rgba(255,255,255,.7);color:#fff;background:rgba(255,255,255,.1)}
+  .hero .pill:hover{background:#fff;color:var(--ink)}
+  .hero .pill-solid{background:var(--rose);border-color:var(--rose)}
+  .hero .pill-solid:hover{background:#fff;color:var(--rose-deep)}
+  .hero-phone{font-family:Cairo,sans-serif;font-size:.9rem;letter-spacing:.06em;color:rgba(255,255,255,.85);direction:ltr}
 
-  /* ---------- marquee ---------- */
-  .marquee{background:var(--verm);color:#fff;overflow:hidden;border-block:2px solid var(--green-2)}
-  .marquee-in{display:flex;gap:32px;padding-block:10px;white-space:nowrap;font-family:"Aref Ruqaa",serif;font-size:1.02rem;animation:slide 24s linear infinite}
-  .marquee-in span{display:inline-flex;align-items:center;gap:32px}
-  .marquee-in i{font-style:normal;color:rgba(255,255,255,.55);font-size:.8em}
-  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-  @media(prefers-reduced-motion:reduce){.marquee-in{animation:none}}
+  section{padding-block:var(--pad)}
+  .head{text-align:center;max-width:640px;margin:0 auto clamp(30px,4vw,48px)}
+  .head h2{font-size:clamp(1.9rem,4.4vw,3rem);margin-block:14px 12px}
+  .head p{color:var(--ink-soft);font-size:.98rem}
 
-  /* ---------- section head ---------- */
-  .sec{padding-block:clamp(38px,6vw,84px)}
-  .head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-block-end:clamp(22px,3.4vw,40px)}
-  .head h2{font-size:clamp(1.9rem,4.6vw,3.4rem);line-height:1.1;margin:0;font-weight:700;letter-spacing:-.015em;position:relative;padding-block-end:10px}
-  .head h2::after{content:"";position:absolute;inset-block-end:0;inset-inline-start:0;width:74px;height:6px;background:var(--verm)}
-  .head p{margin:0;max-width:40ch;color:var(--ink-soft);font-size:.98rem}
-  .head .latin{color:var(--verm)}
-
-  /* ---------- services ---------- */
-  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.4vw,30px)}
-  .card{position:relative;display:block;background:var(--cream-2);box-shadow:var(--shadow);padding:12px 12px 0;transition:transform .18s}
-  .card:nth-child(1){transform:rotate(-.9deg)}
-  .card:nth-child(2){transform:rotate(.8deg)}
-  .card:nth-child(3){transform:rotate(-.7deg)}
-  .card:nth-child(4){transform:rotate(1deg)}
-  .card:hover{transform:rotate(0) translateY(-4px)}
-  .card .tape{position:absolute;inset-block-start:-14px;inset-inline-start:50%;margin-inline-start:-58px;width:116px;height:26px;background:rgba(200,164,122,.85);transform:rotate(-3deg);z-index:2}
-  .card:nth-child(even) .tape{transform:rotate(4deg)}
-  .card figure{margin:0;overflow:hidden;position:relative}
-  .card img{aspect-ratio:5/4;object-fit:cover;width:100%;background:#e7dcc9;transition:transform .5s}
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,24px)}
+  .card{display:flex;flex-direction:column;background:transparent}
+  .card figure{margin:0;border-radius:10px;overflow:hidden;background:var(--tint-sand);aspect-ratio:4/5}
+  .card img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
   .card:hover img{transform:scale(1.03)}
-  .card .idx{position:absolute;inset-block-start:8px;inset-inline-start:12px;font-family:"Playfair Display",serif;font-size:clamp(1.6rem,2.6vw,2.4rem);
-    color:rgba(244,235,219,.9);mix-blend-mode:difference;letter-spacing:.04em;line-height:1}
-  .card .body{padding:16px 6px 20px;display:flex;flex-direction:column;gap:6px}
-  .card h3{margin:0;font-size:clamp(1.3rem,2.2vw,1.7rem);font-weight:700}
-  .card p{margin:0;color:var(--ink-soft);font-size:.96rem}
-  .card .go{margin-block-start:6px;display:inline-flex;align-items:center;gap:8px;color:var(--verm);font-size:1rem;
-    border-bottom:2px solid rgba(214,0,110,.4);align-self:flex-start;padding-block-end:1px}
-  .card .go svg{width:15px;height:15px}
-  .custom-line{margin:clamp(20px,3vw,30px) 0 0;font-family:"Aref Ruqaa",serif;font-size:1.2rem;color:var(--ink-soft);text-align:center}
-  .custom-line a{color:var(--verm);border-bottom:2px dashed rgba(214,0,110,.55);white-space:nowrap}
-  @media(max-width:700px){.cards{grid-template-columns:1fr}.card{transform:none}.card img{aspect-ratio:4/3}}
+  .card h3{font-size:1.14rem;margin-block:14px 6px}
+  .card p{color:var(--ink-soft);font-size:.86rem;line-height:1.75;margin-block-end:14px}
+  .card .pill{width:100%;margin-block-start:auto;min-height:44px;font-size:13px}
+  .custom-line{text-align:center;margin-block-start:clamp(24px,3vw,36px);color:var(--ink-soft);font-size:.92rem}
+  .custom-line a{color:var(--rose);border-bottom:1px solid rgba(216,27,122,.4);padding-block:6px;display:inline-block}
+  .custom-line a:hover{border-color:var(--rose)}
 
-  /* ---------- steps ---------- */
-  .steps{background:var(--green);color:var(--cream);position:relative;padding-block:clamp(40px,6vw,78px)}
-  .steps .head h2{color:var(--cream)}
-  .steps .head p{color:rgba(244,235,219,.7)}
-  .step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,44px)}
-  .step{border-block-start:2px solid rgba(244,235,219,.22);padding-block-start:14px}
-  .step .n{display:block;font-family:"Playfair Display",serif;font-size:clamp(2.4rem,5vw,4rem);line-height:.9;color:var(--verm);margin-block-end:10px}
-  .step h3{margin:0 0 6px;font-size:1.16rem;color:#fff}
-  .step p{margin:0;color:rgba(244,235,219,.72);font-size:.94rem}
-  @media(max-width:820px){.step-grid{grid-template-columns:1fr;gap:18px}}
+  .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:0}
+  .strip figure{margin:0;aspect-ratio:1/1;overflow:hidden;background:var(--tint-sand)}
+  .strip img{width:100%;height:100%;object-fit:cover}
+  .strip-note{text-align:center;color:var(--ink-soft);font-size:.78rem;max-width:52ch;margin:18px auto 0;line-height:1.8}
+  .strip-cta{text-align:center;margin-block-start:clamp(20px,3vw,30px)}
 
-  /* ---------- gallery ---------- */
-  .gal{background:var(--green-2);color:var(--cream);padding-block:clamp(34px,5vw,64px)}
-  .gal .head h2{color:var(--cream)}
-  .gal .head .latin{color:var(--kraft)}
-  .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.6vw,20px)}
-  .shot{position:relative;background:var(--cream-2);padding:9px;margin:0;box-shadow:0 18px 34px -20px rgba(0,0,0,.8)}
-  .shot:nth-child(odd){transform:rotate(-1.6deg)}
-  .shot:nth-child(even){transform:rotate(1.4deg)}
-  .shot img{aspect-ratio:3/4;object-fit:cover;width:100%}
-  .shot figcaption{font-family:"Aref Ruqaa",serif;font-size:.84rem;text-align:center;color:var(--ink-soft);padding-block:6px 4px}
-  .shot::before{content:"";position:absolute;inset-block-start:-10px;inset-inline-start:50%;margin-inline-start:-36px;width:72px;height:20px;background:rgba(200,164,122,.8);transform:rotate(-4deg)}
-  .fine{margin:18px 0 0;font-size:.8rem;color:rgba(244,235,219,.55)}
-  @media(max-width:760px){
-    .strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-block-end:10px;-webkit-overflow-scrolling:touch}
-    .shot{flex:0 0 70%;transform:none}
+  .svc{padding-block:clamp(44px,6vw,84px)}
+  .svc .inner{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(22px,4vw,56px);align-items:center}
+  .svc .copy .eyebrow{justify-content:flex-start;margin-block-end:10px}
+  .svc .copy .eyebrow::after{display:none}
+  .svc h3{font-size:clamp(1.6rem,3.4vw,2.35rem);margin-block-end:12px}
+  .svc p{color:#5f5245;font-size:.94rem;max-width:36ch;margin-block-end:20px}
+  .svc .shots{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.6vw,16px)}
+  .svc .shots figure{margin:0;border-radius:10px;overflow:hidden;aspect-ratio:3/4;background:var(--paper-2)}
+  .svc .shots img{width:100%;height:100%;object-fit:cover}
+  .svc .shots.single{grid-template-columns:1fr}
+  .svc .shots.single figure{aspect-ratio:16/9}
+  .t-pink{background:var(--tint-pink)}
+  .t-green{background:var(--tint-green)}
+  .t-blue{background:var(--tint-blue)}
+  .t-sand{background:var(--tint-sand)}
+
+  .ticker{overflow:hidden;border-block:1px solid var(--line);background:var(--paper-2);padding-block:9px}
+  .ticker-in{display:flex;gap:34px;width:max-content;animation:slide 34s linear infinite;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft);white-space:nowrap}
+  .ticker-in span::after{content:"✦";color:var(--rose);margin-inline-start:34px}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(50%)}}
+  @media(prefers-reduced-motion:reduce){.ticker-in{animation:none}}
+
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);text-align:center}
+  .step .n{display:block;font-family:Amiri,serif;font-size:1.6rem;color:var(--rose);margin-block-end:6px}
+  .step h4{margin:0 0 6px;font-family:Amiri,serif;font-size:1.12rem}
+  .step p{color:var(--ink-soft);font-size:.86rem;max-width:28ch;margin-inline:auto}
+
+  .band{position:relative;background:
+    radial-gradient(circle at 20% 20%,rgba(216,27,122,.10),transparent 40%),
+    radial-gradient(circle at 80% 70%,rgba(232,163,61,.14),transparent 42%),
+    var(--tint-pink)}
+  .quote{background:var(--paper-2);border-radius:14px;max-width:660px;margin-inline:auto;padding:clamp(30px,5vw,52px);text-align:center;box-shadow:0 20px 44px -34px rgba(58,46,34,.4)}
+  .quote h2{font-size:clamp(1.7rem,3.6vw,2.5rem);margin-block:12px 10px}
+  .quote p{color:var(--ink-soft);font-size:.94rem;margin-block-end:22px}
+  .quote .phone{display:block;margin-block-start:14px;font-size:.86rem;letter-spacing:.08em;color:var(--ink-soft);direction:ltr}
+
+  footer{background:var(--paper-2);border-top:1px solid var(--line);padding-block:clamp(34px,5vw,54px) 26px;text-align:center}
+  .foot .brand{justify-content:center;margin-block-end:8px}
+  .foot p{color:var(--ink-soft);font-size:.85rem}
+  .foot-links{display:flex;justify-content:center;flex-wrap:wrap;gap:22px;margin-block:20px 18px;font-size:.86rem}
+  .foot-links a{color:var(--ink-soft);min-height:44px;display:inline-flex;align-items:center}
+  .foot-links a:hover{color:var(--rose)}
+  .foot small{color:#9a8b7a;font-size:.76rem}
+
+  .fab{position:fixed;inset-block-end:18px;inset-inline-start:18px;z-index:50;display:none;width:52px;height:52px;border-radius:50%;background:var(--rose);color:#fff;place-content:center;box-shadow:0 12px 24px -12px rgba(168,20,92,.7)}
+  .fab svg{width:24px;height:24px}
+
+  @media(max-width:900px){
+    .cards{grid-template-columns:1fr 1fr}
+    .svc .inner{grid-template-columns:1fr}
+    .svc .copy p{max-width:none}
+    .steps{grid-template-columns:1fr;gap:26px}
+    nav{display:none}
+    .hero{min-height:min(78vh,600px)}
+    .fab{display:grid}
+    .strip{grid-template-columns:1fr 1fr}
   }
-
-  /* ---------- cta ---------- */
-  .cta{position:relative;background:var(--verm);color:#fff;padding-block:clamp(46px,7vw,92px)}
-  .cta::before{content:"";position:absolute;inset-block-start:-16px;inset-inline:0;height:18px;
-    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='18' viewBox='0 0 56 18'%3E%3Cpath d='M0 18V8l8-6 8 7 8-8 8 8 8-7 8 6v10Z' fill='%23d6006e'/%3E%3C/svg%3E") repeat-x;background-size:56px 18px}
-  .cta-in{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(22px,4vw,54px);align-items:center}
-  .cta h2{font-size:clamp(2.2rem,6vw,4.6rem);line-height:1;margin:0;font-weight:700;letter-spacing:-.02em;color:#fff}
-  .cta p{margin:.6em 0 0;color:rgba(255,255,255,.86);max-width:34ch}
-  .cta-side{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
-  .cta .btn{background:var(--green);color:var(--cream);box-shadow:5px 5px 0 rgba(0,0,0,.55)}
-  .cta .btn:hover{box-shadow:8px 8px 0 rgba(0,0,0,.6)}
-  .cta-phone{font-family:"Playfair Display",serif;font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:.06em;direction:ltr;unicode-bidi:isolate}
-  .cta-phone small{display:block;font-family:Amiri,serif;font-size:.8rem;letter-spacing:0;color:rgba(255,255,255,.75);direction:rtl}
-  @media(max-width:820px){.cta-in{grid-template-columns:1fr}}
-
-  /* ---------- footer ---------- */
-  footer{background:var(--green);color:rgba(244,235,219,.8);padding-block:30px 24px;border-top:1px solid rgba(244,235,219,.15)}
-  .foot{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;font-size:.9rem}
-  .foot .brand{color:var(--cream);font-size:1rem}
-  .foot-links{display:flex;gap:18px;flex-wrap:wrap}
-  .foot-links a:hover{color:var(--verm)}
-  .copy{width:100%;font-size:.76rem;opacity:.6;margin:0}
-
-  .fab{position:fixed;inset-block-end:16px;inset-inline-start:16px;z-index:50;width:56px;height:56px;border-radius:50%;
-    background:var(--verm);color:#fff;display:grid;place-content:center;box-shadow:0 14px 26px -10px rgba(0,0,0,.7)}
-  .fab svg{width:26px;height:26px}
-  @media(min-width:861px){.fab{display:none}}
-
-  /* ---------- bold sticker pass ---------- */
-  h1,h2,h3,.card h3,.head h2,.cta h2,.btn,.sticker-pill,.card .go{font-family:Cairo,"Amiri",serif}
-  h1{font-weight:900;letter-spacing:-.035em;line-height:.95}
-  h1 em{font-family:"Aref Ruqaa",serif}
-  h2,.head h2{font-weight:900;letter-spacing:-.02em}
-  .card h3{font-weight:800}
-  .card{border:3px solid var(--ink);border-radius:20px;box-shadow:10px 10px 0 var(--ink);padding:0;overflow:hidden}
-  .card .body{padding:16px 16px 20px}
-  .card .tape{border-radius:2px}
-  .card .go{font-weight:800;border-bottom-width:3px}
-  .shot{border:3px solid var(--ink);border-radius:14px;box-shadow:8px 8px 0 rgba(0,0,0,.85)}
-  .btn{border-radius:999px;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);font-weight:800}
-  .btn-ghost{border-color:var(--ink);box-shadow:6px 6px 0 rgba(244,235,219,.28)}
-  .wa-mini{border:2px solid var(--ink);font-family:Cairo,serif;font-weight:700}
-  .sticker-pill{display:inline-flex;align-items:center;gap:8px;background:var(--verm);color:#fff;border:3px solid var(--ink);
-    border-radius:999px;padding:5px 16px;transform:rotate(-2deg);font-weight:800;font-size:.82rem;letter-spacing:.06em;
-    text-transform:uppercase;box-shadow:4px 4px 0 var(--ink)}
-  .head .latin{background:var(--verm);color:#fff;border:3px solid var(--ink);border-radius:999px;padding:4px 14px;transform:rotate(-2deg);
-    display:inline-block;box-shadow:4px 4px 0 var(--ink);letter-spacing:.14em}
-  .checker{height:18px;background:repeating-conic-gradient(var(--ink) 0 25%, var(--cream) 0 50%) 0 0/18px 18px;border-block:3px solid var(--ink)}
-  .cta{border-block-start:3px solid var(--ink)}
-  .stamp{border:3px solid var(--cream)}
-
-  /* ---------- product presentation: depth + tinted panels ---------- */
-  .hero-media{perspective:1100px}
-  .hero-media .frame{background:linear-gradient(155deg,#fffaf3 0%,#f4e7d7 55%,#e9d8c4 100%);padding:0;overflow:hidden}
-  .hero-media img{mix-blend-mode:multiply;transform:rotateY(-4deg) rotateX(2deg) scale(1.04);filter:saturate(1.06) contrast(1.04)}
-  .hero-media .frame::after{content:"";position:absolute;inset:0;pointer-events:none;
-    background:linear-gradient(115deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 38%,rgba(255,255,255,0) 62%,rgba(255,255,255,.22) 100%)}
-  .hero-media .frame::before{content:"";position:absolute;z-index:1;inset:auto 8% -2% 8%;height:16%;border-radius:50%;
-    background:radial-gradient(ellipse at center, rgba(0,0,0,.28), rgba(0,0,0,0) 72%);filter:blur(8px)}
-  .card figure{background:linear-gradient(158deg,#fffaf3 0%,#f3e6d5 55%,#e6d3bd 100%);perspective:900px}
-  .card img{mix-blend-mode:multiply;transform:rotateX(3deg) scale(1.03);filter:saturate(1.06) contrast(1.05);transition:transform .5s}
-  .card:hover img{transform:rotateX(0deg) scale(1.06)}
-  .card figure::after{content:"";position:absolute;inset:0;pointer-events:none;
-    background:linear-gradient(120deg,rgba(255,255,255,.5),rgba(255,255,255,0) 42%)}
-  .shot{background:linear-gradient(160deg,#fffaf3,#ecdfcd)}
-  .shot img{mix-blend-mode:multiply}
-
-  /* ---------- sizing pass ---------- */
-  html,body{max-width:100%}
-  .wrap{padding-inline:18px}
-  img{max-width:100%}
-  .btn{min-height:50px;padding:14px 24px}
-  .wa-mini{min-height:42px}
-  .lang{min-height:36px}
-  .card .go{min-height:44px;align-items:center}
-  .hero-media .frame,.card figure{overflow:hidden}
-  h1{font-size:clamp(2.4rem,11.5vw,4.6rem);overflow-wrap:break-word}
-  .head h2{font-size:clamp(1.65rem,6.6vw,3rem)}
-  .card h3{font-size:clamp(1.15rem,4.6vw,1.6rem)}
-  .custom-line{font-size:1.05rem}
-  /* samples: no clipped scroller on phones, a 2-col grid instead */
-  @media(max-width:760px){
-    .strip{display:grid;grid-template-columns:1fr 1fr;overflow:visible;scroll-snap-type:none;gap:12px;padding-block-end:0}
-    .shot{flex:none;width:auto;transform:none}
-    .shot img{aspect-ratio:3/4}
+  @media(max-width:560px){
+    body{font-size:15px}
+    .cards{grid-template-columns:1fr}
+    .card figure{aspect-ratio:1/1}
+    .svc .shots figure{aspect-ratio:1/1}
+    .hero-actions .pill{flex:1 1 auto}
+    .hero-phone{width:100%}
   }
-
-  .brand,.bar nav a{display:inline-flex;align-items:center;min-height:44px}
-  .bar nav a{padding-inline:8px}
-  .wa-mini{min-height:44px;padding-block:11px}
-  .lang{min-height:44px;padding-inline:14px;display:inline-flex;align-items:center}
-  .custom-line a{display:inline-flex;align-items:center;min-height:44px;padding-inline:4px}
-  @media(max-width:400px){
-    .wrap{padding-inline:14px}
-    .card .body{padding:12px 12px 16px}
-    .step .n{font-size:2.2rem}
-    .marquee-in{font-size:.92rem}
-  }
-
-  /* palette variants: ?var=1..5 */
-  html[data-var="2"]{--cream:#fdf1f4;--cream-2:#fffafc;--green:#e84a94;--green-2:#c23277;--verm:#f79ac1;--verm-2:#8e2a5c;--kraft:#b5c374;--ink:#8e2a5c;--ink-soft:#a4507f}
-  html[data-var="3"]{--cream:#eaf7ef;--cream-2:#f7fdfa;--green:#3cbfa2;--green-2:#2ba189;--verm:#f2a3c0;--verm-2:#1f6b5e;--kraft:#f6d06a;--ink:#1f6b5e;--ink-soft:#3f8578}
-  html[data-var="4"]{--cream:#efeae1;--cream-2:#f8f5ef;--green:#b49a82;--green-2:#8c735e;--verm:#d9c4b0;--verm-2:#4a3b33;--kraft:#c3ccd2;--ink:#4a3b33;--ink-soft:#6f5c50}
-  html[data-var="5"]{--cream:#f5ecdd;--cream-2:#fbf5e9;--green:#c9674a;--green-2:#a34a32;--verm:#e0a3a0;--verm-2:#6b3320;--kraft:#c1a554;--ink:#6b3320;--ink-soft:#8a5540}
-  html[data-var="1"] .st-spark{color:#eea62c}
-  html[data-var="1"] .kicker span{color:#a3254e}
-
-
-
-  /* light-dominant pass: cream page, fuchsia and mustard as accents */
-  body{background:var(--cream);color:var(--verm-2)}
-  .bar{background:var(--cream);color:var(--verm-2);border-bottom:3px solid var(--verm-2)}
-  .bar nav{color:var(--verm-2)}
-  .bar nav a:hover{color:var(--green);border-color:var(--green)}
-  .brand svg{color:var(--verm-2)}
-  .lang{color:var(--verm-2);border-color:var(--verm-2)}
-  .lang:hover{background:var(--verm-2);color:var(--cream)}
-  .wa-mini{background:var(--verm-2);color:var(--cream);border-color:var(--verm-2)}
-  .hero{background:var(--cream);color:var(--verm-2)}
-  .hero h1{color:var(--verm-2)}
-  .hero h1 em{color:var(--green)}
-  .kicker i{background:var(--kraft)}
-  .kicker span{color:var(--verm-2)}
-  .hero p.lede{color:var(--ink-soft)}
-  .btn{background:var(--green);color:var(--cream);border-color:var(--verm-2);box-shadow:6px 6px 0 var(--kraft)}
-  .btn-ghost{background:var(--cream-2);color:var(--verm-2);border-color:var(--verm-2);box-shadow:6px 6px 0 rgba(142,18,87,.18)}
-  .hero-phone{color:var(--verm-2)}
-  .hero-media .frame{background:#fff;border-color:var(--verm-2)}
-  .stamp{border-color:var(--verm-2);color:var(--verm-2)}
-  .st-spark{color:var(--kraft)}
-  .sticker{color:var(--kraft)}
-  .marquee{background:var(--kraft);color:var(--verm-2);border-color:var(--verm-2)}
-  .checker{background:repeating-conic-gradient(var(--verm) 0 25%, var(--cream) 0 50%) 0 0/18px 18px}
-  .sec{background:var(--cream)}
-  .sec .head h2{color:var(--verm-2)}
-  .sec .head p{color:var(--ink-soft)}
-  .head h2::after{background:var(--green)}
-  .head .latin{background:var(--kraft);color:var(--verm-2);border-color:var(--verm-2);box-shadow:4px 4px 0 var(--verm-2)}
-  .sticker-pill{background:var(--verm-2);color:var(--cream);border-color:var(--verm-2);box-shadow:4px 4px 0 var(--kraft)}
-  .card{background:var(--cream-2);color:var(--verm-2);border-color:var(--verm-2);box-shadow:10px 10px 0 var(--verm)}
-  .card h3{color:var(--verm-2)}
-  .card p{color:var(--ink-soft)}
-  .card .go{color:var(--verm-2)}
-  .card figure{background:#fff}
-  .card .idx{background:var(--verm-2);color:var(--cream)}
-  .tape{background:rgba(238,166,44,.55)}
-  .custom-line{color:var(--verm-2)}
-  .custom-line a{color:var(--green);border-bottom-color:rgba(224,36,127,.5)}
-  .steps{background:var(--cream-2);color:var(--verm-2)}
-  .steps .head h2{color:var(--verm-2)}
-  .steps .head .latin{background:var(--verm-2);color:var(--cream)}
-  .step .n{color:var(--green)}
-  .step p{color:var(--ink-soft)}
-  .gal{background:var(--cream);color:var(--verm-2)}
-  .gal .head h2{color:var(--verm-2)}
-  .gal .head .latin{background:var(--kraft);color:var(--verm-2)}
-  .shot{background:#fff;border-color:var(--verm-2);box-shadow:8px 8px 0 var(--verm)}
-  .shot figcaption{color:var(--ink-soft)}
-  .cta{background:var(--green);color:var(--cream);border-color:var(--verm-2)}
-  .cta .btn{background:var(--cream);color:var(--verm-2);border-color:var(--cream);box-shadow:6px 6px 0 var(--kraft)}
-  footer{background:var(--cream);color:var(--verm-2);border-top:3px solid var(--verm-2)}
-  .foot .brand{color:var(--verm-2)}
-  .foot-links a{color:var(--verm-2)}
-  .fab{background:var(--green);color:var(--cream)}
-
-  .hero::before{background:radial-gradient(circle,rgba(238,166,44,.22),rgba(238,166,44,0) 62%)}
-  .hero-media .frame{background:#fff}
-  .card figure{background:#fff}
-  .shot{background:#fff}
-  .card figure::after,.shot::after{opacity:.35}
-
-  /* crockera pass: light fields, one tint per category, one saturated band */
-  .hero{background:var(--cream)}
-  .hero::before{background:none}
-  .bar{background:var(--cream);border-bottom:2px solid rgba(142,18,87,.16)}
-  .marquee{background:var(--green);color:var(--cream);border-color:var(--verm-2)}
-  .checker{background:repeating-conic-gradient(var(--verm-2) 0 25%, var(--cream) 0 50%) 0 0/18px 18px}
-  .sec{background:var(--cream)}
-  .card{background:#fffdf6;border:2px solid var(--verm-2);box-shadow:6px 6px 0 rgba(142,18,87,.10);padding:0;overflow:hidden}
-  .cards .card:nth-of-type(1){background:#fde6f0}
-  .cards .card:nth-of-type(2){background:#e4f5e7}
-  .cards .card:nth-of-type(3){background:#e3eefb}
-  .cards .card:nth-of-type(4){background:#fdf1d4}
-  .card figure{background:#fff;border-radius:0;margin:0}
-  .card .body{background:#fffdf8;border-top:1px solid rgba(142,18,87,.10)}
-  .card .idx{background:#fffdf8;color:var(--verm-2);border:2px solid var(--verm-2)}
-  .card .go{color:var(--verm-2)}
-  .steps{background:#e9f6ee}
-  .steps .head h2{color:var(--verm-2)}
-  .step .n{color:var(--green)}
-  .step p{color:#6f7f74}
-  .gal{background:#fdf6df}
-  .shot{background:#fff;border:2px solid var(--verm-2);box-shadow:6px 6px 0 rgba(142,18,87,.14)}
-  .cta{background:#fdf0cf;color:var(--verm-2);border-color:rgba(142,18,87,.14)}
-  .cta h2{color:var(--verm-2)}
-  .cta .btn{background:var(--green);color:var(--cream);border-color:var(--verm-2);box-shadow:5px 5px 0 var(--kraft)}
-  footer{background:var(--cream);color:var(--verm-2);border-top:2px solid rgba(142,18,87,.16)}
-  .foot .brand,.foot-links a{color:var(--verm-2)}
-  .foot-links a:hover{color:var(--green)}
-
-  /* every section on a colour */
-  body{background:#ffe27a}
-  .bar{background:#ffe27a;border-bottom:2px solid rgba(142,18,87,.18)}
-  .hero{background:#ffe27a}
-  .sec{background:#ffe9c7}
-  .cards .card:nth-of-type(1){background:#ffb3d1}
-  .cards .card:nth-of-type(2){background:#b8ecc0}
-  .cards .card:nth-of-type(3){background:#b9d9fb}
-  .cards .card:nth-of-type(4){background:#ffd98a}
-  .card .body{background:#fff7e2}
-  .card figure{background:#fff7e2}
-  .hero-media .frame{background:#fff7e2}
-  .steps{background:#b8ecc0}
-  .gal{background:#f9c6dd}
-  .shot{background:#fff7e2}
-  .cta{background:#ffd98a;border-color:rgba(142,18,87,.14)}
-  footer{background:#e7d6ff;border-top:2px solid rgba(142,18,87,.16)}
-  .checker{background:repeating-conic-gradient(#e0247f 0 25%, #ffe27a 0 50%) 0 0/18px 18px}
 </style>
 </head>
 <body id="top">
-<div class="grain" aria-hidden="true"></div>
 
-<header class="bar">
-  <div class="wrap bar-in">
+<div class="announce">كل الطلبات على واتساب · <span dir="ltr">055 965 4906</span></div>
+
+<header>
+  <div class="wrap bar">
     <a class="brand" href="#top" aria-label="لمة وورلد">
-      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 1.8 38.2 20 20 38.2 1.8 20Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M15.2 12.6v12.8h9.2" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
-      <span>لمة وورلد</span>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3.2 36.8 20 20 36.8 3.2 20Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.4 12.8v12.6h9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg>
+      <span data-en="Lammah World">لمة وورلد</span>
     </a>
     <nav>
       <a href="#services" data-en="Services">الخدمات</a>
       <a href="#how" data-en="How to order">كيف تطلب</a>
       <a href="#work" data-en="Samples">نماذج</a>
     </nav>
-    <div class="bar-tools">
+    <div class="tools">
       <button class="lang" type="button" id="langBtn" aria-label="Switch language">EN</button>
-      <a class="wa-mini" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%84%D9%85%D8%A9%20%D9%88%D9%88%D8%B1%D9%84%D8%AF." target="_blank" rel="noopener">
+      <a class="pill pill-solid" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%84%D9%85%D8%A9%20%D9%88%D9%88%D8%B1%D9%84%D8%AF." target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.2 15.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.2 8.2 0 0 1 12 3.8Zm-3.1 4c-.2 0-.5.1-.7.3-.3.3-.8.8-.8 1.9 0 1.1.8 2.2 1 2.4.1.2 1.6 2.5 3.9 3.4 1.9.8 2.3.6 2.7.6.4 0 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1 0-.1-.2-.2-.4-.3l-1.4-.7c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.7-1a6.4 6.4 0 0 1-1.2-1.5c-.1-.2 0-.3.1-.4l.4-.5c.1-.2.1-.3 0-.5l-.6-1.5c-.2-.4-.3-.4-.5-.4Z"/></svg>
         <span data-en="WhatsApp">واتساب</span>
       </a>
@@ -404,172 +188,168 @@
   </div>
 </header>
 
-<main>
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="kicker"><i aria-hidden="true"></i><span data-en="Custom printing · Gifts · Digital">طباعة مخصّصة · هدايا · حلول رقمية</span></div>
-        <h1 data-en="Your idea starts here.">فكرتك <em>تبدأ</em> هنا</h1>
-        <p class="lede" data-en="We print on clothes and mugs, model in 3D and wrap gifts — details that look like you.">نطبع على الملابس والأكواب، نعمل المجسّمات، ونغلّف الهدايا. تفاصيل تشبهك من أول قطعة لآخر تفصيلة.</p>
-        <div class="hero-actions">
-          <a class="btn" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%84%D9%85%D8%A9%20%D9%88%D9%88%D8%B1%D9%84%D8%AF." target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.2 15.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.2 8.2 0 0 1 12 3.8Z"/></svg>
-            <span data-en="Order on WhatsApp">اطلب على واتساب</span>
-          </a>
-          <a class="btn btn-ghost" href="#services" data-en="See the services">شوف الخدمات</a>
-        </div>
-        <p class="hero-phone">055 965 4906<small data-en="WhatsApp">واتساب</small></p>
-      </div>
-      <div class="hero-media">
-        <svg class="sticker st-star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 1.5 24 15l13.5 5-13.5 5L20 38.5 16 25 2.5 20 16 15Z" fill="currentColor"/></svg>
-        <div class="frame">
-          <span class="tape" aria-hidden="true"></span>
-          <span class="tape b" aria-hidden="true"></span>
-          <img src="img/p-tee-model.webp" width="1100" height="1650" alt="شخص بتيشيرت مطبوع">
-        </div>
-        <div class="stamp" data-en="LAMMAH WORLD · MADE BY HAND">لمة وورلد<br>شغل بإيد</div>
-        <svg class="sticker st-spark" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 0l3.2 11.8L30 15l-11.8 3.2L15 30l-3.2-11.8L0 15l11.8-3.2Z" fill="currentColor"/></svg>
-      </div>
-    </div>
-  </section>
-
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-in">
-      <span>تيشيرتات وهوديز <i>✦</i> أكواب بطباعة <i>✦</i> مجسّمات ثلاثية الأبعاد <i>✦</i> هدايا وتغليف <i>✦</i> حلول رقمية <i>✦</i></span>
-      <span>تيشيرتات وهوديز <i>✦</i> أكواب بطباعة <i>✦</i> مجسّمات ثلاثية الأبعاد <i>✦</i> هدايا وتغليف <i>✦</i> حلول رقمية <i>✦</i></span>
+<section class="hero">
+  <img src="img/p-tee-model.webp" width="1100" height="1650" alt="تيشيرت مطبوع من لمة وورلد">
+  <div class="hero-in wrap">
+    <div class="eyebrow" data-en="Custom print · gifts · digital">طباعة مخصّصة · هدايا · حلول رقمية</div>
+    <h1 data-en-html="Your idea <em>starts</em> here">فكرتك <em>تبدأ</em> هنا</h1>
+    <p data-en="We print on clothes and mugs, make 3D pieces, and wrap gifts. Details that look like you, from the first piece to the last touch.">نطبع على الملابس والأكواب، نعمل المجسّمات، ونغلّف الهدايا. تفاصيل تشبهك من أول قطعة لآخر تفصيلة.</p>
+    <div class="hero-actions">
+      <a class="pill pill-solid" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%84%D9%85%D8%A9%20%D9%88%D9%88%D8%B1%D9%84%D8%AF." target="_blank" rel="noopener" data-en="Order on WhatsApp">اطلب على واتساب</a>
+      <a class="pill" href="#services" data-en="See services">شوف الخدمات</a>
+      <span class="hero-phone" dir="ltr">055 965 4906</span>
     </div>
   </div>
+</section>
 
-  <div class="checker" aria-hidden="true"></div>
-
-  <section class="sec" id="services">
-    <div class="wrap">
-      <div class="head">
-        <h2 data-en="Four services. One workshop.">أربع خدمات. ورشة واحدة.</h2>
-        <p><span class="latin">Services</span><br><span data-en="Pick a service and WhatsApp opens with a ready message.">اضغط الخدمة، ويفتح واتساب برسالة جاهزة نكمل بيها التفاصيل.</span></p>
-      </div>
-
-      <div class="cards">
-        <a class="card" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3.%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%82%D8%B7%D8%B9%D8%A9%20%D9%88%D8%A7%D9%84%D9%84%D9%88%D9%86%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85/%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA%3A%20___." target="_blank" rel="noopener">
-          <span class="tape" aria-hidden="true"></span>
-          <figure><span class="idx">01</span><img src="img/p-tee-black.webp" width="1100" height="1650" alt="تيشيرت أسود بطبعة" loading="lazy"></figure>
-          <div class="body">
-            <h3 data-en="Clothing printing">طباعة على الملابس</h3>
-            <p data-en="T-shirts, hoodies and custom pieces — design, colour, size, quantity.">تيشيرتات، هوديز وقطع مخصّصة. التصميم واللون والمقاس والكمية.</p>
-            <span class="go"><span data-en="Order on WhatsApp">اطلب على واتساب</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></span>
-          </div>
-        </a>
-
-        <a class="card" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF.%20%D8%B3%D8%A3%D8%B1%D8%B3%D9%84%20%D8%B5%D9%88%D8%B1%D8%A9%20%D8%A3%D9%88%20%D9%85%D9%84%D9%81%20%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%D8%8C%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF%3A%20___%D8%8C%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___." target="_blank" rel="noopener">
-          <span class="tape" aria-hidden="true"></span>
-          <figure><span class="idx">02</span><img src="img/p-3d.webp" width="1100" height="1653" alt="طابعة ثلاثية الأبعاد تطبع مجسّماً" loading="lazy"></figure>
-          <div class="body">
-            <h3 data-en="3D printing">الطباعة ثلاثية الأبعاد</h3>
-            <p data-en="Models and pieces made to order — send a file, the size and the use.">مجسّمات وقطع حسب الطلب. أرسل الملف والأبعاد والاستخدام.</p>
-            <span class="go"><span data-en="Order on WhatsApp">اطلب على واتساب</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></span>
-          </div>
-        </a>
-
-        <a class="card" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%A3%D9%83%D9%88%D8%A7%D8%A8.%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%83%D9%88%D8%A8/%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D9%85%D9%88%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%3A%20___." target="_blank" rel="noopener">
-          <span class="tape" aria-hidden="true"></span>
-          <figure><span class="idx">03</span><img src="img/p-mug-enamel.webp" width="1000" height="1500" alt="كوب سيراميك أبيض على أرضية فاتحة" loading="lazy"></figure>
-          <div class="body">
-            <h3 data-en="Mug printing">طباعة على الأكواب</h3>
-            <p data-en="Mugs with your design for people, occasions and gifts.">أكواب بتصميمك للأفراد والمناسبات والهدايا. التصميم والعدد.</p>
-            <span class="go"><span data-en="Order on WhatsApp">اطلب على واتساب</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></span>
-          </div>
-        </a>
-
-        <a class="card" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A7%20%D9%88%D8%A7%D9%84%D8%AA%D8%BA%D9%84%D9%8A%D9%81.%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%3A%20___%D8%8C%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%87%D8%AF%D9%8A%D8%A9%20%D8%A3%D9%88%20%D8%A7%D9%84%D9%81%D9%83%D8%B1%D8%A9%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B9%D8%AF%3A%20___." target="_blank" rel="noopener">
-          <span class="tape" aria-hidden="true"></span>
-          <figure><span class="idx">04</span><img src="img/p-gift.webp" width="1100" height="733" alt="هدية مغلّفة بشريط" loading="lazy"></figure>
-          <div class="body">
-            <h3 data-en="Gifts and packaging">الهدايا والتغليف</h3>
-            <p data-en="Custom gifts and packaging touches that fit your occasion.">هدايا مخصّصة ولمسات تغليف تناسب مناسبتك. الفكرة والكمية والموعد.</p>
-            <span class="go"><span data-en="Order on WhatsApp">اطلب على واتساب</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></span>
-          </div>
-        </a>
-      </div>
-      <p class="custom-line"><span data-en="A special request or digital work?">طلبات خاصة أو حلول رقمية؟</span> <a href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%A7%D8%B5%20%D8%A3%D9%88%20%D8%AD%D9%84%D9%88%D9%84%20%D8%B1%D9%82%D9%85%D9%8A%D8%A9%20%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A.%20%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B9%D8%AF%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%3A%20___." target="_blank" rel="noopener" data-en="Write to us on WhatsApp">اكتب لنا على واتساب</a></p>
+<section id="services">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Services</div>
+      <h2 data-en="Four services. One workshop.">أربع خدمات. ورشة واحدة.</h2>
+      <p data-en="Tap a service and WhatsApp opens with a ready message.">اضغط الخدمة، ويفتح واتساب برسالة جاهزة نكمل بيها التفاصيل.</p>
     </div>
-  </section>
-
-  <section class="steps" id="how">
-    <div class="wrap">
-      <div class="head">
-        <h2 data-en="Three steps. No guesswork.">ثلاث خطوات. من غير لف ودوران.</h2>
-        <p><span class="latin">How it works</span></p>
-      </div>
-      <div class="step-grid">
-        <div class="step">
-          <span class="n">01</span>
-          <h3 data-en="Choose what you need">اختر ما تحتاجه</h3>
-          <p data-en="The piece or the service, and the quantity that suits you.">نوع القطعة أو الخدمة، والكمية المناسبة لك.</p>
-        </div>
-        <div class="step">
-          <span class="n">02</span>
-          <h3 data-en="Share your idea">شاركنا فكرتك</h3>
-          <p data-en="Your design file, or the details of the idea and the sizes.">تصميمك أو تفاصيل الفكرة والمقاسات المطلوبة.</p>
-        </div>
-        <div class="step">
-          <span class="n">03</span>
-          <h3 data-en="Review your quote">راجع عرضك</h3>
-          <p data-en="Availability, specs, cost and the time it takes — before you confirm.">التوفّر والمواصفات والتكلفة ووقت التجهيز، قبل التأكيد.</p>
-        </div>
-      </div>
+    <div class="cards">
+      <a class="card" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3.%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%82%D8%B7%D8%B9%D8%A9%20%D9%88%D8%A7%D9%84%D9%84%D9%88%D9%86%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85/%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA%3A%20___." target="_blank" rel="noopener">
+        <figure><img src="img/p-tee-black.webp" width="1100" height="1650" alt="تيشيرت أسود بطبعة" loading="lazy"></figure>
+        <h3 data-en="Printing on clothes">طباعة على الملابس</h3>
+        <p data-en="Tees, hoodies and custom pieces. Design, colour, size and quantity.">تيشيرتات، هوديز وقطع مخصّصة. التصميم واللون والمقاس والكمية.</p>
+        <span class="pill" data-en="Order on WhatsApp">اطلب على واتساب</span>
+      </a>
+      <a class="card" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF.%20%D8%B3%D8%A3%D8%B1%D8%B3%D9%84%20%D8%B5%D9%88%D8%B1%D8%A9%20%D8%A3%D9%88%20%D9%85%D9%84%D9%81%20%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%D8%8C%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF%3A%20___%D8%8C%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___." target="_blank" rel="noopener">
+        <figure><img src="img/p-3d.webp" width="1100" height="1653" alt="طابعة ثلاثية الأبعاد تطبع مجسّماً" loading="lazy"></figure>
+        <h3 data-en="3D printing">الطباعة ثلاثية الأبعاد</h3>
+        <p data-en="Models and parts on demand. Send the file, dimensions and use.">مجسّمات وقطع حسب الطلب. أرسل الملف والأبعاد والاستخدام.</p>
+        <span class="pill" data-en="Order on WhatsApp">اطلب على واتساب</span>
+      </a>
+      <a class="card" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%A3%D9%83%D9%88%D8%A7%D8%A8.%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%83%D9%88%D8%A8/%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D9%85%D9%88%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%3A%20___." target="_blank" rel="noopener">
+        <figure><img src="img/p-mug-enamel.webp" width="1000" height="1500" alt="كوب معدني أبيض" loading="lazy"></figure>
+        <h3 data-en="Printing on mugs">طباعة على الأكواب</h3>
+        <p data-en="Mugs with your design for people, occasions and gifts. Design and count.">أكواب بتصميمك للأفراد والمناسبات والهدايا. التصميم والعدد.</p>
+        <span class="pill" data-en="Order on WhatsApp">اطلب على واتساب</span>
+      </a>
+      <a class="card" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A7%20%D9%88%D8%A7%D9%84%D8%AA%D8%BA%D9%84%D9%8A%D9%81.%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%3A%20___%D8%8C%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%87%D8%AF%D9%8A%D8%A9%20%D8%A3%D9%88%20%D8%A7%D9%84%D9%81%D9%83%D8%B1%D8%A9%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B9%D8%AF%3A%20___." target="_blank" rel="noopener">
+        <figure><img src="img/p-gift.webp" width="1100" height="733" alt="هدية مغلّفة بشريط" loading="lazy"></figure>
+        <h3 data-en="Gifts and wrapping">الهدايا والتغليف</h3>
+        <p data-en="Custom gifts and wrapping touches for your occasion. Idea, count and date.">هدايا مخصّصة ولمسات تغليف تناسب مناسبتك. الفكرة والكمية والموعد.</p>
+        <span class="pill" data-en="Order on WhatsApp">اطلب على واتساب</span>
+      </a>
     </div>
-  </section>
+    <p class="custom-line"><span data-en="Special requests or digital work?">طلبات خاصة أو حلول رقمية؟</span> <a href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%A7%D8%B5%20%D8%A3%D9%88%20%D8%AD%D9%84%D9%88%D9%84%20%D8%B1%D9%82%D9%85%D9%8A%D8%A9%20%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A.%20%D9%88%D8%B5%D9%81%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B9%D8%AF%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%3A%20___." target="_blank" rel="noopener" data-en="Message us on WhatsApp">اكتب لنا على واتساب</a></p>
+  </div>
+</section>
 
-  <section class="gal" id="work">
-    <div class="wrap">
-      <div class="head">
-        <h2 data-en="From the workshop">من الورشة</h2>
-        <p><span class="latin">Samples</span></p>
-      </div>
-      <div class="strip">
-        <figure class="shot"><img src="img/p-hoodie.webp" width="1000" height="1334" alt="شخص بهودي مطبوع" loading="lazy"><figcaption data-en="hoodie">هودي</figcaption></figure>
-        <figure class="shot"><img src="img/p-3d-mini.webp" width="1000" height="1500" alt="طابعة ثلاثية الأبعاد تطبع قطع صغيرة" loading="lazy"><figcaption data-en="3D printing">طباعة ٣D</figcaption></figure>
-        <figure class="shot"><img src="img/p-mug-enamel.webp" width="1000" height="1500" alt="كوب معدني أبيض" loading="lazy"><figcaption data-en="mugs">أكواب</figcaption></figure>
-        <figure class="shot"><img src="img/p-gift.webp" width="1100" height="733" alt="هدية مغلّفة" loading="lazy"><figcaption data-en="gifts">هدايا</figcaption></figure>
-      </div>
-      <p class="fine" data-en="Some photos are illustrative samples; availability and material are reviewed before an order is confirmed.">بعض الصور نماذج توضيحية؛ نراجع التوفّر والخامة وإمكانية التنفيذ قبل تأكيد الطلب.</p>
-    </div>
-  </section>
+<div class="strip" id="work">
+  <figure><img src="img/p-hoodie.webp" width="1000" height="1334" alt="شخص بهودي مطبوع" loading="lazy"></figure>
+  <figure><img src="img/p-3d-mini.webp" width="1000" height="1500" alt="طابعة ثلاثية الأبعاد تطبع قطع صغيرة" loading="lazy"></figure>
+  <figure><img src="img/p-mug.webp" width="1100" height="1412" alt="كوب سيراميك أبيض" loading="lazy"></figure>
+  <figure><img src="img/p-gift.webp" width="1100" height="733" alt="هدية مغلّفة" loading="lazy"></figure>
+</div>
+<div class="wrap">
+  <p class="strip-note" data-en="Some photos are illustrative samples; we confirm availability, material and feasibility before confirming an order.">بعض الصور نماذج توضيحية؛ نراجع التوفّر والخامة وإمكانية التنفيذ قبل تأكيد الطلب.</p>
+  <div class="strip-cta"><a class="pill" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%84%D9%85%D8%A9%20%D9%88%D9%88%D8%B1%D9%84%D8%AF." target="_blank" rel="noopener" data-en="Order on WhatsApp">اطلب على واتساب</a></div>
+</div>
 
-  <section class="cta">
-    <div class="wrap cta-in">
-      <div>
-        <h2 data-en="Let's start it together.">نبدأها معًا.</h2>
-        <p data-en="Write to us what you need and we will guide you to the best way to order.">اكتب لنا ما تحتاجه، وسنرشدك لأفضل طريقة للطلب.</p>
-      </div>
-      <div class="cta-side">
-        <a class="btn" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%84%D9%85%D8%A9%20%D9%88%D9%88%D8%B1%D9%84%D8%AF." target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.2 15.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.2 8.2 0 0 1 12 3.8Z"/></svg>
-          <span data-en="Open WhatsApp">افتح واتساب</span>
-        </a>
-        <div class="cta-phone">055 965 4906<small data-en="WhatsApp">واتساب</small></div>
-      </div>
+<div class="ticker" aria-hidden="true"><div class="ticker-in"><span>tees</span><span>hoodies</span><span>3D pieces</span><span>mugs</span><span>gifts</span><span>wrapping</span><span>custom design</span><span>tees</span><span>hoodies</span><span>3D pieces</span><span>mugs</span><span>gifts</span><span>wrapping</span><span>custom design</span></div></div>
+
+<section class="svc t-pink">
+  <div class="wrap inner">
+    <div class="copy">
+      <div class="eyebrow">01 — Apparel</div>
+      <h3 data-en="Printing on clothes">طباعة على الملابس</h3>
+      <p data-en="Tees, hoodies and custom pieces. We sort the design, the colour, the size and the quantity with you on WhatsApp.">تيشيرتات، هوديز وقطع مخصّصة. نضبط معاك التصميم واللون والمقاس والكمية على واتساب.</p>
+      <a class="pill" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3.%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%82%D8%B7%D8%B9%D8%A9%20%D9%88%D8%A7%D9%84%D9%84%D9%88%D9%86%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85/%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA%3A%20___." target="_blank" rel="noopener" data-en="Order on WhatsApp">اطلب على واتساب</a>
     </div>
-  </section>
-</main>
+    <div class="shots">
+      <figure><img src="img/p-tee-black.webp" width="1100" height="1650" alt="تيشيرت أسود بطبعة" loading="lazy"></figure>
+      <figure><img src="img/p-hoodie.webp" width="1000" height="1334" alt="هودي مطبوع" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="svc t-green">
+  <div class="wrap inner">
+    <div class="copy">
+      <div class="eyebrow">02 — 3D printing</div>
+      <h3 data-en="3D printing">الطباعة ثلاثية الأبعاد</h3>
+      <p data-en="Models and parts on demand. Send the file, the dimensions and what it is for, and we come back with the specs.">مجسّمات وقطع حسب الطلب. ابعت الملف والأبعاد والاستخدام، ونرجعلك بالمواصفات.</p>
+      <a class="pill" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF.%20%D8%B3%D8%A3%D8%B1%D8%B3%D9%84%20%D8%B5%D9%88%D8%B1%D8%A9%20%D8%A3%D9%88%20%D9%85%D9%84%D9%81%20%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%D8%8C%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF%3A%20___%D8%8C%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___." target="_blank" rel="noopener" data-en="Order on WhatsApp">اطلب على واتساب</a>
+    </div>
+    <div class="shots">
+      <figure><img src="img/p-3d.webp" width="1100" height="1653" alt="طابعة ثلاثية الأبعاد" loading="lazy"></figure>
+      <figure><img src="img/p-3d-mini.webp" width="1000" height="1500" alt="قطع مطبوعة ثلاثية الأبعاد" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="svc t-blue">
+  <div class="wrap inner">
+    <div class="copy">
+      <div class="eyebrow">03 — Mugs</div>
+      <h3 data-en="Printing on mugs">طباعة على الأكواب</h3>
+      <p data-en="Mugs with your design for one person, an occasion or a whole gift set. Tell us the design and the count.">أكواب بتصميمك لشخص واحد أو مناسبة أو طقم هدايا كامل. قولنا التصميم والعدد.</p>
+      <a class="pill" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%A3%D9%83%D9%88%D8%A7%D8%A8.%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%83%D9%88%D8%A8/%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D9%85%D9%88%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%3A%20___." target="_blank" rel="noopener" data-en="Order on WhatsApp">اطلب على واتساب</a>
+    </div>
+    <div class="shots">
+      <figure><img src="img/p-mug-enamel.webp" width="1000" height="1500" alt="كوب معدني" loading="lazy"></figure>
+      <figure><img src="img/p-mug.webp" width="1100" height="1412" alt="كوب سيراميك" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="svc t-sand">
+  <div class="wrap inner">
+    <div class="copy">
+      <div class="eyebrow">04 — Gifts</div>
+      <h3 data-en="Gifts and wrapping">الهدايا والتغليف</h3>
+      <p data-en="Custom gifts and wrapping touches for your occasion. Send the idea, the count and the date you need it.">هدايا مخصّصة ولمسات تغليف تناسب مناسبتك. ابعت الفكرة والكمية والموعد اللي تحتاجه.</p>
+      <a class="pill" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A7%20%D9%88%D8%A7%D9%84%D8%AA%D8%BA%D9%84%D9%8A%D9%81.%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%3A%20___%D8%8C%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%87%D8%AF%D9%8A%D8%A9%20%D8%A3%D9%88%20%D8%A7%D9%84%D9%81%D9%83%D8%B1%D8%A9%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B9%D8%AF%3A%20___." target="_blank" rel="noopener" data-en="Order on WhatsApp">اطلب على واتساب</a>
+    </div>
+    <div class="shots single">
+      <figure><img src="img/p-gift.webp" width="1100" height="733" alt="هدية مغلّفة" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">How it works</div>
+      <h2 data-en="Three steps. No back and forth.">ثلاث خطوات. من غير لف ودوران.</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="n">01</span><h4 data-en="Pick what you need">اختر ما تحتاجه</h4><p data-en="The type of piece or service, and the quantity that suits you.">نوع القطعة أو الخدمة، والكمية المناسبة لك.</p></div>
+      <div class="step"><span class="n">02</span><h4 data-en="Share your idea">شاركنا فكرتك</h4><p data-en="Your design, or the details, the idea and the sizes you need.">تصميمك أو تفاصيل الفكرة والمقاسات المطلوبة.</p></div>
+      <div class="step"><span class="n">03</span><h4 data-en="Review your quote">راجع عرضك</h4><p data-en="Availability, specs, cost and lead time, before you confirm.">التوفّر والمواصفات والتكلفة ووقت التجهيز، قبل التأكيد.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="quote">
+      <div class="eyebrow">Lammah World</div>
+      <h2 data-en="Let's start it together.">نبدأها معًا.</h2>
+      <p data-en="Tell us what you need and we will walk you through the easiest way to order.">اكتب لنا ما تحتاجه، وسنرشدك لأفضل طريقة للطلب.</p>
+      <a class="pill pill-solid" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%84%D9%85%D8%A9%20%D9%88%D9%88%D8%B1%D9%84%D8%AF." target="_blank" rel="noopener" data-en="Open WhatsApp">افتح واتساب</a>
+      <span class="phone">055 965 4906</span>
+    </div>
+  </div>
+</section>
 
 <footer>
   <div class="wrap foot">
     <a class="brand" href="#top">
-      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 1.8 38.2 20 20 38.2 1.8 20Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M15.2 12.6v12.8h9.2" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
-      <span>لمة وورلد</span>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3.2 36.8 20 20 36.8 3.2 20Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.4 12.8v12.6h9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg>
+      <span data-en="Lammah World">لمة وورلد</span>
     </a>
-    <p style="margin:0" data-en="Ideas that bring us together. Details that look like you.">أفكار تجمعنا. وتفاصيل تعبّر عنك.</p>
+    <p data-en="Ideas that bring us together. Details that speak for you.">أفكار تجمعنا. وتفاصيل تعبّر عنك.</p>
     <div class="foot-links">
       <a href="#services" data-en="Services">الخدمات</a>
       <a href="#how" data-en="How to order">كيف تطلب</a>
       <a href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%84%D9%85%D8%A9%20%D9%88%D9%88%D8%B1%D9%84%D8%AF." target="_blank" rel="noopener" data-en="WhatsApp">واتساب</a>
     </div>
-    <p class="copy">© 2026 لمة وورلد — جميع الحقوق محفوظة.</p>
+    <small>© 2026 لمة وورلد — جميع الحقوق محفوظة.</small>
   </div>
 </footer>
 
@@ -578,24 +358,24 @@
 </a>
 
 <script>
-(function(){
-  var btn=document.getElementById('langBtn');
-  var nodes=[].slice.call(document.querySelectorAll('[data-en]'));
-  nodes.forEach(function(n){ n.dataset.ar=n.innerHTML; });
-  var en=false;
-  btn.addEventListener('click',function(){
-    en=!en;
-    document.documentElement.lang = en ? 'en' : 'ar';
-    document.documentElement.dir = en ? 'ltr' : 'rtl';
-    nodes.forEach(function(n){ n.innerHTML = en ? n.dataset.en : n.dataset.ar; });
-    btn.textContent = en ? 'AR' : 'EN';
-    document.title = en ? 'Lammah World — your idea starts here' : 'لمة وورلد — فكرتك تبدأ هنا';
-  });
-})();
-</script>
-<script>
-  (function(){var v=new URLSearchParams(location.search).get('var');
-  document.documentElement.dataset.var=(['1','2','3','4','5'].indexOf(v)>-1)?v:'1';})();
+  (function(){
+    var btn=document.getElementById('langBtn');
+    var nodes=[].slice.call(document.querySelectorAll('[data-en]'));
+    var h1=document.querySelector('h1');
+    var ar=h1.innerHTML;
+    var on=false;
+    btn.addEventListener('click',function(){
+      on=!on;
+      document.documentElement.lang=on?'en':'ar';
+      document.documentElement.dir=on?'ltr':'rtl';
+      btn.textContent=on?'ع':'EN';
+      nodes.forEach(function(n){
+        if(!n.dataset.ar){n.dataset.ar=n.textContent}
+        n.textContent=on?n.dataset.en:n.dataset.ar;
+      });
+      h1.innerHTML=on?h1.dataset.enHtml:ar;
+    });
+  })();
 </script>
 </body>
 </html>
