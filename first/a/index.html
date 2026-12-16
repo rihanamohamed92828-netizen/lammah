@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لمة وورلد | طباعة وهدايا</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Almarai:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#f7efe3; --sand:#eee0c7; --paper:#fbf6f0; --ink:#3a2e22; --brown:#9b6232;
+  --olive:#acb57e; --mint:#e4e9d0; --pink:#f6e1e1; --rose:#c97d8e; --red:#b8433a;
+  --line:rgba(58,46,34,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family:Almarai,system-ui,sans-serif;font-size:14px;line-height:1.8}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.serif{font-family:Amiri,serif;font-weight:700;line-height:1.25}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+.candy{height:26px;background:repeating-linear-gradient(45deg,var(--red) 0 14px,#fdf7ef 14px 28px)}
+.shipbar{background:var(--cream);text-align:center;font-size:12px;padding:6px 10px;border-bottom:1px solid var(--line)}
+
+header{background:var(--cream);position:sticky;top:0;z-index:40;border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:26px;height:84px}
+.logo{font-family:Amiri,serif;font-size:34px;font-weight:700;line-height:1;display:flex;align-items:center;gap:9px}
+.logo i{width:16px;height:16px;border-radius:50%;background:var(--red);display:block}
+nav{display:flex;gap:20px;font-size:13px;flex:1}
+nav a{padding:4px 0;border-bottom:1px solid transparent}
+nav a:hover{border-color:var(--ink)}
+.ic{display:flex;gap:14px;align-items:center}
+.ic svg{width:19px;height:19px;stroke:var(--ink);fill:none;stroke-width:1.5}
+.burger{display:none}
+
+.hero{position:relative;height:640px;overflow:hidden}
+.hero img{height:100%}
+.hero .cta{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);background:#fdf7ef;color:var(--ink);border-radius:999px;padding:11px 26px;font-size:13px;box-shadow:0 6px 20px rgba(58,46,34,.15)}
+.hero .cta:hover{background:#fff}
+
+.eyebrow{text-align:center;font-size:11px;letter-spacing:3px;color:var(--brown);text-transform:uppercase}
+.eyebrow::before,.eyebrow::after{content:"✦";margin:0 10px;color:var(--red);font-size:9px}
+.sec-title{text-align:center;font-size:clamp(28px,4vw,46px);margin:8px 0 6px}
+.sec-sub{text-align:center;font-size:13px;color:#6b5844}
+.section{padding:44px 0}
+.section.tight{padding:34px 0 44px}
+
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 18px;margin-top:26px}
+.pcard .ph{position:relative;border-radius:9px;overflow:hidden;aspect-ratio:4/5;background:var(--sand)}
+.pcard .ph img{transition:transform .7s ease}
+.pcard:hover .ph img{transform:scale(1.05)}
+.pcard .ph .acts{position:absolute;top:8px;left:8px;display:grid;gap:6px}
+.pcard .ph .acts span{width:26px;height:26px;border-radius:50%;background:#fdf7efcc;display:grid;place-items:center}
+.pcard .ph .acts svg{width:13px;height:13px;stroke:var(--ink);fill:none;stroke-width:1.6}
+.pcard h3{font-size:17px;margin-top:9px;font-weight:700}
+.pcard .price{font-size:12px;color:#6b5844;margin:1px 0 8px}
+.pcard .btn{display:block;text-align:center;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:7px 10px;background:transparent}
+.pcard .btn:hover{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.center{text-align:center;margin-top:30px}
+.pill{display:inline-block;background:var(--brown);color:#fdf7ef;border-radius:999px;padding:11px 30px;font-size:13px}
+.pill:hover{background:var(--ink)}
+
+.band{background:var(--sand);border-top:6px solid transparent;border-bottom:6px solid transparent;border-image:repeating-linear-gradient(45deg,var(--red) 0 10px,#fdf7ef 10px 20px) 6}
+.band h2{text-align:center;font-size:clamp(30px,4.6vw,54px);padding:26px 12px 0}
+.band h2 em{font-style:italic;color:var(--brown)}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:22px 0 0}
+.strip .im{aspect-ratio:1/1;overflow:hidden}
+.strip .im img{transition:transform .8s ease}
+.strip .im:hover img{transform:scale(1.06)}
+
+.coll{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.coll a{position:relative;border-radius:9px;overflow:hidden;aspect-ratio:3/2;display:block;background:var(--sand)}
+.coll span{position:absolute;inset-inline-start:12px;bottom:10px;font-size:13px;color:var(--ink);background:#fdf7efdd;border-radius:999px;padding:5px 13px}
+
+.duo{display:grid;grid-template-columns:0.9fr 1.6fr;gap:34px;align-items:center;padding:44px 20px}
+.duo .lead{text-align:center}
+.duo .lead .art{width:88px;margin:0 auto 12px}
+.duo h2{font-size:clamp(28px,3.4vw,42px);margin:6px 0 8px}
+.duo p{font-size:13px;color:#6b5844;max-width:30ch;margin:0 auto 14px}
+.duo .eyebrow{font-size:10px;letter-spacing:2px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid3 .pcard h3{font-size:15px}
+
+.gingham{background:
+  repeating-linear-gradient(0deg,rgba(201,125,134,.22) 0 18px,transparent 18px 36px),
+  repeating-linear-gradient(90deg,rgba(201,125,134,.22) 0 18px,transparent 18px 36px),var(--pink)}
+.matcha{background:
+  radial-gradient(circle at 12% 20%,rgba(172,181,126,.35) 0 2px,transparent 2px) 0 0/60px 60px,var(--mint)}
+.beans{background:
+  radial-gradient(ellipse at 20% 30%,rgba(155,98,50,.16) 0 3px,transparent 4px) 0 0/70px 70px,var(--cream)}
+
+.marquee{overflow:hidden;background:var(--rose);color:#fdf7ef;padding:7px 0;font-size:12px}
+.mq{display:flex;gap:26px;white-space:nowrap;animation:mq 30s linear infinite}
+.mq span::after{content:"✦";margin-inline-start:26px;font-size:8px;vertical-align:middle}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(50%)}}
+.marquee.brown{background:var(--brown)}
+
+.rowhead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px}
+
+.since{padding:46px 20px;background:
+  repeating-linear-gradient(0deg,rgba(201,125,134,.2) 0 18px,transparent 18px 36px),
+  repeating-linear-gradient(90deg,rgba(201,125,134,.2) 0 18px,transparent 18px 36px),#f2dcd9}
+.since .card{max-width:620px;margin:0 auto;background:var(--paper);border-radius:10px;padding:34px 30px;text-align:center}
+.since p{font-family:Amiri,serif;font-size:clamp(18px,2.4vw,24px);line-height:1.7}
+.since .foot-note{font-size:10px;letter-spacing:2px;color:var(--brown);margin-top:16px}
+
+.feat{background:repeating-linear-gradient(90deg,rgba(238,224,199,.85) 0 26px,var(--cream) 26px 52px);padding:44px 0}
+.feat h2{text-align:center;font-size:clamp(24px,3.2vw,40px)}
+.chips{display:flex;gap:14px;overflow:hidden;margin-top:20px}
+.chips .track{display:flex;gap:14px;animation:mq 34s linear infinite}
+.chips b{width:104px;height:104px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font-size:11px;text-align:center;flex:0 0 auto;border:1px solid var(--line);padding:8px;font-weight:400}
+
+footer{background:var(--sand);padding:40px 0 30px;text-align:center}
+footer h3{font-size:17px;margin-bottom:10px}
+.fl{display:flex;gap:18px;justify-content:center;font-size:12px;flex-wrap:wrap}
+.sub{display:flex;max-width:330px;margin:12px auto 0;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--paper)}
+.sub input{flex:1;border:0;background:transparent;padding:10px 12px;font-family:inherit;font-size:12px;color:var(--ink)}
+.sub button{border:0;background:transparent;padding:0 14px;cursor:pointer}
+.sub svg{width:15px;height:15px;stroke:var(--ink);fill:none;stroke-width:1.6}
+.fnote{font-size:11px;color:#6b5844;margin-top:26px}
+
+.fab{position:fixed;inset-inline-start:16px;bottom:16px;z-index:60;background:var(--brown);color:#fdf7ef;border-radius:999px;padding:12px 18px;font-size:13px;display:flex;align-items:center;gap:8px;box-shadow:0 10px 24px rgba(58,46,34,.25)}
+.fab svg{width:18px;height:18px;fill:#fdf7ef}
+
+@media(max-width:900px){
+  nav,.shipbar{display:none}
+  .burger{display:grid;place-items:center;width:34px;height:34px}
+  .hero{height:440px}
+  .grid4{grid-template-columns:repeat(2,1fr)}
+  .grid3{grid-template-columns:repeat(2,1fr)}
+  .strip{grid-template-columns:repeat(2,1fr)}
+  .coll{grid-template-columns:repeat(2,1fr)}
+  .duo{grid-template-columns:1fr;padding:30px 16px;gap:20px}
+  .duo .lead{order:-1}
+  .sec-title{font-size:26px}
+  .since .card{padding:24px 18px}
+  .chips b{width:84px;height:84px;font-size:10px}
+}
+.reveal{transition:.7s ease}
+
+</style>
+</head>
+<body>
+
+<div class="candy"></div>
+<div class="shipbar">الطلبات كلها على واتساب 055 965 4906 · الطلب على واتساب</div>
+
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top">لمة<i></i></a>
+    <nav>
+      <a href="#top">الرئيسية</a>
+      <a href="#shop">المتجر</a>
+      <a href="#about">عن لمة</a>
+      <a href="#faq">أسئلة</a>
+      <a href="#faq">الاستبدال</a>
+      <a href="https://wa.me/966559654906">تواصل</a>
+    </nav>
+    <div class="ic">
+      <a href="https://wa.me/966559654906" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M20 11.8a8 8 0 1 1-3.1-6.3"/><path d="M8.6 8.2c-.4 1.6.7 3.6 2 4.9s3.3 2.3 4.8 1.9l.7-1.6-2-1-.9.9c-.7-.3-1.5-1-2-1.8l.9-.9-1-2z"/></svg></a>
+      <a href="#shop" aria-label="المفضلة"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.6-7 9-7 9z"/></svg></a>
+      <a class="burger" href="#shop" aria-label="القائمة"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <img decoding="async" src="../img/c-hero.webp" alt="طباعة على التيشيرتات في ورشة لمة">
+  <a class="cta" href="#shop">شوف مختارات الورشة</a>
+</div>
+
+<section class="section" id="shop">
+  <div class="wrap">
+    <div class="eyebrow">مختارات الورشة</div>
+    <h2 class="sec-title">مختارات لمة</h2>
+    <p class="sec-sub">تيشيرتات وأكواب ومجسمات وتغليف، كلها بتتعمل على طلبك.</p>
+    <div class="grid4">
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/c-apparel.webp" alt="تيشيرت مطبوع"><div class="acts"><span><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.6-7 9-7 9z"/></svg></span></div></div><h3>تيشيرت مطبوع</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%8A%D8%B4%D9%8A%D8%B1%D8%AA%20%D9%85%D8%B7%D8%A8%D9%88%D8%B9">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/c-apparel2.webp" alt="هودي مطبوع"><div class="acts"><span><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.6-7 9-7 9z"/></svg></span></div></div><h3>هودي مطبوع</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D9%87%D9%88%D8%AF%D9%8A%20%D9%85%D8%B7%D8%A8%D9%88%D8%B9">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/c-mug.webp" alt="كوب مطبوع"><div class="acts"><span><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.6-7 9-7 9z"/></svg></span></div></div><h3>كوب مطبوع</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D9%83%D9%88%D8%A8%20%D9%85%D8%B7%D8%A8%D9%88%D8%B9">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/c-mug2.webp" alt="كوب بطباعة"><div class="acts"><span><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.6-7 9-7 9z"/></svg></span></div></div><h3>طقم أكواب مطبوعة</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D8%B7%D9%82%D9%85%20%D8%A3%D9%83%D9%88%D8%A7%D8%A8%20%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A9">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/c-3d.webp" alt="مجسم مطبوع ثلاثي الأبعاد"><div class="acts"><span><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.6-7 9-7 9z"/></svg></span></div></div><h3>مجسم ثلاثي الأبعاد</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D9%85%D8%AC%D8%B3%D9%85%20%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/c-gift.webp" alt="هدية مغلفة"><div class="acts"><span><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.6-7 9-7 9z"/></svg></span></div></div><h3>هدية مغلّفة</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D9%87%D8%AF%D9%8A%D8%A9%20%D9%85%D8%BA%D9%84%D9%81%D8%A9">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/hand-1.webp" alt="قطعة خزف يدوية"><div class="acts"><span><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.6-7 9-7 9z"/></svg></span></div></div><h3>قطعة خزف يدوية</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D9%82%D8%B7%D8%B9%D8%A9%20%D8%AE%D8%B2%D9%81%20%D9%8A%D8%AF%D9%88%D9%8A%D8%A9">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/w-hands.webp" alt="طقم خزف يدوي"><div class="acts"><span><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.6-7 9-7 9z"/></svg></span></div></div><h3>طقم خزف يدوي</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D8%B7%D9%82%D9%85%20%D8%AE%D8%B2%D9%81%20%D9%8A%D8%AF%D9%88%D9%8A">اطلب على واتساب</a></article>
+    </div>
+    <div class="center"><a class="pill" href="https://wa.me/966559654906">اطلب من الورشة</a></div>
+  </div>
+</section>
+
+<section class="band reveal">
+  <div class="eyebrow">لمة على الطبيعة</div>
+  <h2>قطع <em>تبقى معاك</em> كل يوم</h2>
+  <div class="strip">
+    <div class="im"><img decoding="async" src="../img/c-hands.webp" alt="طباعة بالشبلونة"></div>
+    <div class="im"><img decoding="async" src="../img/c-apparel.webp" alt="تيشيرت مطبوع"></div>
+    <div class="im"><img decoding="async" src="../img/w-mug.webp" alt="كوب مطبوع"></div>
+    <div class="im"><img decoding="async" src="../img/c-gift2.webp" alt="تغليف هدايا"></div>
+  </div>
+  <div class="center" style="padding-bottom:30px"><a class="pill" href="https://wa.me/966559654906">اطلب من لمة</a></div>
+</section>
+
+<section class="section tight">
+  <div class="wrap">
+    <h2 class="sec-title" style="text-align:start">تسوّق حسب الخدمة</h2>
+    <div class="coll">
+      <a href="https://wa.me/966559654906?text=%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3"><img decoding="async" src="../img/c-apparel2.webp" alt="طباعة على الملابس"><span>طباعة على الملابس</span></a>
+      <a href="https://wa.me/966559654906?text=%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%A3%D9%83%D9%88%D8%A7%D8%A8"><img decoding="async" src="../img/c-mug4.webp" alt="طباعة على الأكواب"><span>طباعة على الأكواب</span></a>
+      <a href="https://wa.me/966559654906?text=%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF"><img decoding="async" src="../img/c-3d-wide.webp" alt="طباعة ثلاثية الأبعاد"><span>ثلاثية الأبعاد ومجسمات</span></a>
+      <a href="https://wa.me/966559654906?text=%D9%87%D8%AF%D8%A7%D9%8A%D8%A7%20%D9%88%D8%AA%D8%BA%D9%84%D9%8A%D9%81"><img decoding="async" src="../img/c-gift3.webp" alt="هدايا وتغليف"><span>هدايا وتغليف</span></a>
+      <a href="https://wa.me/966559654906?text=%D8%B4%D8%BA%D9%84%20%D9%8A%D8%AF%D9%88%D9%8A"><img decoding="async" src="../img/c-hands2.webp" alt="شغل يدوي"><span>شغل يدوي</span></a>
+      <a href="https://wa.me/966559654906?text=%D8%AD%D9%84%D9%88%D9%84%20%D8%B1%D9%82%D9%85%D9%8A%D8%A9"><img decoding="async" src="../img/w-fabric.webp" alt="حلول رقمية"><span>حلول رقمية</span></a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee"><div class="mq">
+  <span>شغل يدوي</span><span>طباعة حسب الطلب</span><span>هدايا وتغليف</span><span>مجسمات</span><span>أكواب</span><span>تيشيرتات</span><span>شغل يدوي</span><span>طباعة حسب الطلب</span><span>هدايا وتغليف</span><span>مجسمات</span><span>أكواب</span><span>تيشيرتات</span>
+</div></div>
+
+<section class="gingham reveal">
+  <div class="duo wrap" id="hand">
+    <div class="lead">
+      <svg class="art" viewBox="0 0 100 100"><circle cx="50" cy="52" r="30" fill="#fbf6f0" stroke="#3a2e22" stroke-width="2"/><path d="M50 22c6-12 20-14 26-6-10 2-18 6-26 6z" fill="#c97d8e" stroke="#3a2e22" stroke-width="2"/><circle cx="40" cy="48" r="3" fill="#3a2e22"/><circle cx="60" cy="48" r="3" fill="#3a2e22"/><path d="M42 62c5 4 11 4 16 0" stroke="#3a2e22" stroke-width="2" fill="none"/></svg>
+      <div class="eyebrow">شغل يدوي</div>
+      <h2>شغل يدوي بحت</h2>
+      <p>قطع بتتعمل واحدة واحدة باليد، وكل قطعة بتطلع مختلفة عن التانية.</p>
+      <a class="pill" href="https://wa.me/966559654906?text=%D8%B4%D8%BA%D9%84%20%D9%8A%D8%AF%D9%88%D9%8A">شوف الشغل اليدوي</a>
+    </div>
+    <div class="grid3">
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/c-mug.webp" alt="أكواب خزف يدوية"></div><h3>أكواب خزف يدوية</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D8%A3%D9%83%D9%88%D8%A7%D8%A8%20%D8%AE%D8%B2%D9%81%20%D9%8A%D8%AF%D9%88%D9%8A%D8%A9">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/hand-1.webp" alt="قطع خزف مشغولة باليد"></div><h3>قطع خزف مشغولة</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D9%82%D8%B7%D8%B9%20%D8%AE%D8%B2%D9%81">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/w-hands.webp" alt="طباعة بالشبلونة"></div><h3>طباعة بالشبلونة</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%A8%D8%A7%D9%84%D8%B4%D8%A8%D9%84%D9%88%D9%86%D8%A9">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/c-gift5.webp" alt="قطع مشغولة"></div><h3>قطع مشغولة بالطلب</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D9%82%D8%B7%D8%B9%20%D9%85%D8%B4%D8%BA%D9%88%D9%84%D8%A9">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/c-hands.webp" alt="حروف مكتوبة باليد"></div><h3>حروف مكتوبة باليد</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D8%AD%D8%B1%D9%88%D9%81%20%D9%85%D9%83%D8%AA%D9%88%D8%A8%D8%A9">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/c-gift.webp" alt="تغليف يدوي"></div><h3>تغليف يدوي</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D8%AA%D8%BA%D9%84%D9%8A%D9%81%20%D9%8A%D8%AF%D9%88%D9%8A">اطلب على واتساب</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="matcha reveal">
+  <div class="duo wrap">
+    <div class="lead">
+      <svg class="art" viewBox="0 0 100 100"><path d="M22 40h44v26a14 14 0 0 1-14 14H36a14 14 0 0 1-14-14z" fill="#fbf6f0" stroke="#3a2e22" stroke-width="2"/><path d="M66 46h8a8 8 0 0 1 0 16h-8" fill="none" stroke="#3a2e22" stroke-width="2"/><path d="M34 30c2-6 8-6 10 0M50 30c2-6 8-6 10 0" stroke="#3a2e22" stroke-width="2" fill="none"/></svg>
+      <div class="eyebrow">على الأكواب</div>
+      <h2>لمة على الأكواب</h2>
+      <p>كوب بيبدأ يومك، ومطبوع بتصميمك على طول.</p>
+      <a class="pill" href="https://wa.me/966559654906?text=%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%A3%D9%83%D9%88%D8%A7%D8%A8">اطلب أكواب</a>
+    </div>
+    <div class="grid3">
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/c-mug2.webp" alt="كوب مطبوع"></div><h3>كوب مطبوع بتصميمك</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D9%83%D9%88%D8%A8%20%D9%85%D8%B7%D8%A8%D9%88%D8%B9">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/w-mug.webp" alt="كوب ميناء مطبوع"></div><h3>كوب ميناء مطبوع</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D9%83%D9%88%D8%A8%20%D9%85%D9%8A%D9%86%D8%A7%D8%A1">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/c-mug4.webp" alt="كوب بطباعة كاملة"></div><h3>كوب بطباعة كاملة</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D9%83%D9%88%D8%A8%20%D8%A8%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%D8%A9">اطلب على واتساب</a></article>
+    </div>
+  </div>
+</section>
+
+<div class="marquee brown"><div class="mq">
+  <span>طباعة على الملابس</span><span>مجسمات ثلاثية الأبعاد</span><span>أكواب</span><span>هدايا وتغليف</span><span>شغل يدوي</span><span>حلول رقمية</span><span>طباعة على الملابس</span><span>مجسمات ثلاثية الأبعاد</span><span>أكواب</span><span>هدايا وتغليف</span><span>شغل يدوي</span><span>حلول رقمية</span>
+</div></div>
+
+<section class="beans reveal">
+  <div class="wrap section">
+    <div class="rowhead">
+      <div>
+        <div class="eyebrow" style="text-align:start">هدايا ومناسبات</div>
+        <h2 class="sec-title" style="text-align:start">لمة في الهدية</h2>
+        <p class="sec-sub" style="text-align:start">تغليف وهدايا للمناسبات، جاهزة تتقدّم من غير مجهود.</p>
+      </div>
+      <a class="pill" href="https://wa.me/966559654906?text=%D9%87%D8%AF%D8%A7%D9%8A%D8%A7%20%D9%88%D8%AA%D8%BA%D9%84%D9%8A%D9%81">اطلب هدية</a>
+    </div>
+    <div class="grid4">
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/c-gift2.webp" alt="هدية مغلفة"></div><h3>هدية مغلّفة</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D9%87%D8%AF%D9%8A%D8%A9%20%D9%85%D8%BA%D9%84%D9%81%D8%A9">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/c-gift3.webp" alt="طقم هدايا"></div><h3>طقم هدايا للمناسبات</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D8%B7%D9%82%D9%85%20%D9%87%D8%AF%D8%A7%D9%8A%D8%A7">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/w-fabric.webp" alt="هدية خزف يدوي"></div><h3>هدية خزف يدوي</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D9%87%D8%AF%D9%8A%D8%A9%20%D8%AE%D8%B2%D9%81">اطلب على واتساب</a></article>
+      <article class="pcard"><div class="ph"><img decoding="async" src="../img/c-3d.webp" alt="مجسم هدية"></div><h3>مجسم هدية</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906?text=%D9%85%D8%AC%D8%B3%D9%85%20%D9%87%D8%AF%D9%8A%D8%A9">اطلب على واتساب</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="since reveal" id="about">
+  <div class="card">
+    <div class="eyebrow">من سنة 2020</div>
+    <p>لمة وورلد ورشة صغيرة: بنطبع على الملابس والأكواب، بنعمل مجسمات ثلاثية الأبعاد، وبنغلّف هدايا المناسبات. وبنشتغل شغل يدوي قطعة قطعة.</p>
+    <div class="foot-note">مصنوع بإيد ولدينا ♥</div>
+  </div>
+</section>
+
+<section class="feat reveal">
+  <h2>بنشتغل على</h2>
+  <div class="chips"><div class="track">
+    <b>ملابس<br>مطبوعة</b><b>أكواب</b><b>مجسمات<br>3D</b><b>هدايا<br>وتغليف</b><b>شغل<br>يدوي</b><b>حلول<br>رقمية</b><b>ملابس<br>مطبوعة</b><b>أكواب</b><b>مجسمات<br>3D</b><b>هدايا<br>وتغليف</b><b>شغل<br>يدوي</b><b>حلول<br>رقمية</b>
+  </div></div>
+</section>
+
+<footer id="faq">
+  <div class="wrap">
+    <h3>روابط سريعة</h3>
+    <div class="fl">
+      <a href="#shop">المتجر</a><a href="#about">عن لمة</a><a href="#faq">أسئلة شائعة</a><a href="#faq">شغل يدوي</a><a href="https://wa.me/966559654906">تواصل</a>
+    </div>
+    <h3 style="margin-top:26px">اشترك وميفوتكش جديد لمة</h3>
+    <form class="sub" onsubmit="event.preventDefault();location.href='https://wa.me/966559654906'">
+      <input type="email" placeholder="بريدك الإلكتروني" aria-label="البريد الإلكتروني">
+      <button aria-label="اشترك"><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+    </form>
+    <div class="fnote">© 2026 لمة وورلد · الطلبات على واتساب 055 965 4906 · الدفع عند الطلب</div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/966559654906?text=%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%84%D9%85%D8%A9">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20z"/><path d="M8.6 7.6c-.3 1.7.7 3.9 2.1 5.3s3.6 2.4 5.3 2.1l.8-1.8-2.2-1.1-1 1c-.8-.4-1.7-1.2-2.2-2.1l1-1-1.1-2.2z"/></svg>
+  اطلب على واتساب
+</a>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+</script>
+</body>
+</html>
