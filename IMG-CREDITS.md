@@ -18,3 +18,13 @@
 - `px-mug2.webp` — Minimalist brown mug on wooden surface — https://www.pexels.com/photo/minimalist-brown-mug-on-wooden-surface-31046284/
 - `px-gift.webp` — Vintage kraft paper gift with wax seal and lace — https://www.pexels.com/photo/vintage-kraft-paper-gift-with-wax-seal-and-lace-34769308/
 - `px-gift2.webp` — Elegant holiday gift wrapping with kraft paper — https://www.pexels.com/photo/elegant-holiday-gift-wrapping-with-kraft-paper-35115586/
+
+## دفعة تانية من Pexels (نفس الرخصة التجارية المجانية)
+
+- `p-tee-worn.webp` و `p-tee-worn2.webp` — Young woman in printed white t-shirt (نفس الصورة بقصّين) — https://www.pexels.com/photo/young-woman-in-printed-white-t-shirt-and-red-chiffon-skirt-painting-sitting-on-a-meadow-19221740/
+- `p-tees-row.webp` — Colorful t-shirts on display in a row — https://www.pexels.com/photo/colorful-t-shirts-on-display-in-a-row-40450765/
+- `p-mug-stack.webp` — Stacked polka dot mugs on soft blanket — https://www.pexels.com/photo/stacked-polka-dot-mugs-on-soft-blanket-31101780/
+- `p-mug-duo.webp` — Colorful stacked blue and yellow mugs — https://www.pexels.com/photo/colorful-stacked-blue-and-yellow-mugs-32891969/
+- `p-gift-bed.webp` — Gift box with ribbon on bed — https://www.pexels.com/photo/gift-box-with-ribbon-on-bed-15380968/
+- `p-gift-ribbon.webp` — Festive wrapped gifts on soft fur background — https://www.pexels.com/photo/festive-wrapped-gifts-on-soft-fur-background-32188338/
+- `p-gift-linen.webp` — Elegant gift boxes on soft bedspread — https://www.pexels.com/photo/elegant-gift-boxes-on-soft-bedspread-29873587/
