@@ -205,6 +205,13 @@ footer h3{font-size:17px;margin-bottom:10px}
 .bigimg{border-radius:16px;overflow:hidden;margin:26px auto 0;max-width:1080px;background:var(--sand)}
 .bigimg img{width:100%;aspect-ratio:16/8;object-fit:cover}
 @media(max-width:700px){.bigimg img{aspect-ratio:4/3}}
+.svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:1100px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.svc{grid-template-columns:1fr}}
+.svc .pcard .ph{aspect-ratio:4/3}
+.svc .pcard:nth-child(5){grid-column:1/-1}
+.svc .pcard:nth-child(5) .ph{aspect-ratio:16/6}
+@media(max-width:700px){.svc .pcard:nth-child(5){grid-column:auto}.svc .pcard:nth-child(5) .ph{aspect-ratio:4/3}}
 </style>
 </head>
 <body>
