@@ -11,15 +11,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Playfair+Display:wght@500;700&family=Cairo:wght@700;900&display=swap" rel="stylesheet">
 <style>
   :root{
-    --cream:#f4ebdb;
-    --cream-2:#fbf5e9;
-    --green:#111111;
-    --green-2:#0a0a0a;
-    --verm:#f5178e;
-    --verm-2:#a80055;
-    --kraft:#c8a47a;
-    --ink:#14110e;
-    --ink-soft:#4a4238;
+    --cream:#fdf2c4;
+    --cream-2:#fffbe6;
+    --green:#e0247f;
+    --green-2:#b8136a;
+    --verm:#ff6fae;
+    --verm-2:#8e1257;
+    --kraft:#eea62c;
+    --ink:#8e1257;
+    --ink-soft:#a8407c;
     --rule:rgba(20,17,14,.16);
     --shadow:0 26px 50px -28px rgba(9,20,16,.65);
     --wrap:1200px;
@@ -226,6 +226,90 @@
     background:linear-gradient(120deg,rgba(255,255,255,.5),rgba(255,255,255,0) 42%)}
   .shot{background:linear-gradient(160deg,#fffaf3,#ecdfcd)}
   .shot img{mix-blend-mode:multiply}
+
+  /* ---------- sizing pass ---------- */
+  html,body{max-width:100%}
+  .wrap{padding-inline:18px}
+  img{max-width:100%}
+  .btn{min-height:50px;padding:14px 24px}
+  .wa-mini{min-height:42px}
+  .lang{min-height:36px}
+  .card .go{min-height:44px;align-items:center}
+  .hero-media .frame,.card figure{overflow:hidden}
+  h1{font-size:clamp(2.4rem,11.5vw,4.6rem);overflow-wrap:break-word}
+  .head h2{font-size:clamp(1.65rem,6.6vw,3rem)}
+  .card h3{font-size:clamp(1.15rem,4.6vw,1.6rem)}
+  .custom-line{font-size:1.05rem}
+  /* samples: no clipped scroller on phones, a 2-col grid instead */
+  @media(max-width:760px){
+    .strip{display:grid;grid-template-columns:1fr 1fr;overflow:visible;scroll-snap-type:none;gap:12px;padding-block-end:0}
+    .shot{flex:none;width:auto;transform:none}
+    .shot img{aspect-ratio:3/4}
+  }
+
+  .brand,.bar nav a{display:inline-flex;align-items:center;min-height:44px}
+  .bar nav a{padding-inline:8px}
+  .wa-mini{min-height:44px;padding-block:11px}
+  .lang{min-height:44px;padding-inline:14px;display:inline-flex;align-items:center}
+  .custom-line a{display:inline-flex;align-items:center;min-height:44px;padding-inline:4px}
+  @media(max-width:400px){
+    .wrap{padding-inline:14px}
+    .card .body{padding:12px 12px 16px}
+    .step .n{font-size:2.2rem}
+    .marquee-in{font-size:.92rem}
+  }
+
+  /* palette variants: ?var=1..5 */
+  html[data-var="2"]{--cream:#fdf1f4;--cream-2:#fffafc;--green:#e84a94;--green-2:#c23277;--verm:#f79ac1;--verm-2:#8e2a5c;--kraft:#b5c374;--ink:#8e2a5c;--ink-soft:#a4507f}
+  html[data-var="3"]{--cream:#eaf7ef;--cream-2:#f7fdfa;--green:#3cbfa2;--green-2:#2ba189;--verm:#f2a3c0;--verm-2:#1f6b5e;--kraft:#f6d06a;--ink:#1f6b5e;--ink-soft:#3f8578}
+  html[data-var="4"]{--cream:#efeae1;--cream-2:#f8f5ef;--green:#b49a82;--green-2:#8c735e;--verm:#d9c4b0;--verm-2:#4a3b33;--kraft:#c3ccd2;--ink:#4a3b33;--ink-soft:#6f5c50}
+  html[data-var="5"]{--cream:#f5ecdd;--cream-2:#fbf5e9;--green:#c9674a;--green-2:#a34a32;--verm:#e0a3a0;--verm-2:#6b3320;--kraft:#c1a554;--ink:#6b3320;--ink-soft:#8a5540}
+  html[data-var="1"] .st-spark{color:#eea62c}
+  html[data-var="1"] .kicker span{color:#a3254e}
+
+
+  /* bright colour pass: fuchsia + light yellow + mustard + pink, cream as a touch */
+  body{background:var(--cream);color:var(--ink)}
+  .bar,.hero{background:var(--green);color:var(--cream)}
+  .bar nav{color:rgba(253,242,196,.9)}
+  .lang{color:var(--cream);border-color:rgba(253,242,196,.6)}
+  .lang:hover{background:var(--cream);color:var(--verm-2)}
+  .wa-mini{background:var(--verm-2);color:var(--cream);border-color:var(--cream)}
+  .marquee{background:var(--kraft);color:var(--verm-2);border-color:var(--verm-2)}
+  .checker{background:repeating-conic-gradient(var(--verm) 0 25%, var(--cream) 0 50%) 0 0/18px 18px}
+  .hero h1{color:var(--cream)}
+  .kicker i{background:var(--kraft)}
+  .kicker span{color:var(--cream)}
+  .btn{background:var(--verm-2);color:var(--cream);border-color:var(--verm-2);box-shadow:6px 6px 0 var(--kraft)}
+  .btn-ghost{background:var(--cream);color:var(--verm-2);border-color:var(--verm-2);box-shadow:6px 6px 0 rgba(253,242,196,.35)}
+  .hero-media .frame{background:var(--cream)}
+  .stamp{border-color:var(--cream)}
+  .st-spark{color:var(--kraft)}
+  .sec{background:var(--cream)}
+  .sec .head h2{color:var(--verm-2)}
+  .sec .head p{color:var(--ink-soft)}
+  .card{background:var(--verm);color:var(--verm-2);border-color:var(--verm-2);box-shadow:10px 10px 0 var(--verm-2)}
+  .card h3,.card .go{color:var(--verm-2)}
+  .card p{color:#7d2a55}
+  .card figure{background:var(--cream-2)}
+  .custom-line{color:var(--verm-2)}
+  .custom-line a{color:var(--verm-2);border-bottom-color:rgba(142,18,87,.45)}
+  .head .latin{background:var(--kraft);color:var(--verm-2);border-color:var(--verm-2)}
+  .sticker-pill{background:var(--verm-2);color:var(--cream);border-color:var(--verm-2)}
+  .steps{background:var(--kraft);color:var(--verm-2)}
+  .steps .head h2{color:var(--verm-2)}
+  .steps .head .latin{background:var(--verm-2);color:var(--cream)}
+  .step .n{color:var(--verm-2)}
+  .gal{background:var(--verm);color:var(--verm-2)}
+  .gal .head h2{color:var(--verm-2)}
+  .gal .head .latin{background:var(--kraft);color:var(--verm-2)}
+  .shot{background:var(--cream-2);border-color:var(--verm-2);box-shadow:8px 8px 0 var(--verm-2)}
+  .shot figcaption{color:var(--ink-soft)}
+  .cta{background:var(--verm);color:var(--verm-2);border-color:var(--verm-2)}
+  .cta .btn{background:var(--verm-2);color:var(--cream)}
+  footer{background:var(--green-2);color:rgba(253,242,196,.88)}
+  .foot .brand{color:var(--cream)}
+  .fab{background:var(--verm-2);color:var(--cream)}
 </style>
 </head>
 <body id="top">
@@ -273,7 +357,7 @@
         <div class="frame">
           <span class="tape" aria-hidden="true"></span>
           <span class="tape b" aria-hidden="true"></span>
-          <img src="img/world.webp" width="1200" height="800" alt="منتجات مطبوعة: هودي وتيشيرت وكوب وهدية">
+          <img src="img/p-tee-model.webp" width="1100" height="1650" alt="شخص بتيشيرت مطبوع">
         </div>
         <div class="stamp" data-en="LAMMAH WORLD · MADE BY HAND">لمة وورلد<br>شغل بإيد</div>
         <svg class="sticker st-spark" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 0l3.2 11.8L30 15l-11.8 3.2L15 30l-3.2-11.8L0 15l11.8-3.2Z" fill="currentColor"/></svg>
@@ -300,7 +384,7 @@
       <div class="cards">
         <a class="card" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3.%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%82%D8%B7%D8%B9%D8%A9%20%D9%88%D8%A7%D9%84%D9%84%D9%88%D9%86%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85/%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA%3A%20___." target="_blank" rel="noopener">
           <span class="tape" aria-hidden="true"></span>
-          <figure><span class="idx">01</span><img src="img/hero.webp" width="1000" height="750" alt="هودي وتيشيرت مطبوعين" loading="lazy"></figure>
+          <figure><span class="idx">01</span><img src="img/p-tee-black.webp" width="1100" height="1650" alt="تيشيرت أسود بطبعة" loading="lazy"></figure>
           <div class="body">
             <h3 data-en="Clothing printing">طباعة على الملابس</h3>
             <p data-en="T-shirts, hoodies and custom pieces — design, colour, size, quantity.">تيشيرتات، هوديز وقطع مخصّصة. التصميم واللون والمقاس والكمية.</p>
@@ -311,7 +395,7 @@
 
         <a class="card" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF.%20%D8%B3%D8%A3%D8%B1%D8%B3%D9%84%20%D8%B5%D9%88%D8%B1%D8%A9%20%D8%A3%D9%88%20%D9%85%D9%84%D9%81%20%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%D8%8C%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF%3A%20___%D8%8C%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___." target="_blank" rel="noopener">
           <span class="tape" aria-hidden="true"></span>
-          <figure><span class="idx">02</span><img src="img/castle.webp" width="800" height="800" alt="مجسّم قلعة مطبوع ثلاثي الأبعاد" loading="lazy"></figure>
+          <figure><span class="idx">02</span><img src="img/p-3d.webp" width="1100" height="1653" alt="طابعة ثلاثية الأبعاد تطبع مجسّماً" loading="lazy"></figure>
           <div class="body">
             <h3 data-en="3D printing">الطباعة ثلاثية الأبعاد</h3>
             <p data-en="Models and pieces made to order — send a file, the size and the use.">مجسّمات وقطع حسب الطلب. أرسل الملف والأبعاد والاستخدام.</p>
@@ -322,7 +406,7 @@
 
         <a class="card" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%A3%D9%83%D9%88%D8%A7%D8%A8.%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%83%D9%88%D8%A8/%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D9%85%D9%88%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%3A%20___." target="_blank" rel="noopener">
           <span class="tape" aria-hidden="true"></span>
-          <figure><span class="idx">03</span><img src="img/mug.webp" width="620" height="595" alt="كوب أبيض للطباعة" loading="lazy"></figure>
+          <figure><span class="idx">03</span><img src="img/p-mug-enamel.webp" width="1000" height="1500" alt="كوب سيراميك أبيض على أرضية فاتحة" loading="lazy"></figure>
           <div class="body">
             <h3 data-en="Mug printing">طباعة على الأكواب</h3>
             <p data-en="Mugs with your design for people, occasions and gifts.">أكواب بتصميمك للأفراد والمناسبات والهدايا. التصميم والعدد.</p>
@@ -333,7 +417,7 @@
 
         <a class="card" href="https://wa.me/966559654906?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A7%20%D9%88%D8%A7%D9%84%D8%AA%D8%BA%D9%84%D9%8A%D9%81.%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%3A%20___%D8%8C%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%87%D8%AF%D9%8A%D8%A9%20%D8%A3%D9%88%20%D8%A7%D9%84%D9%81%D9%83%D8%B1%D8%A9%3A%20___%D8%8C%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___%D8%8C%20%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B9%D8%AF%3A%20___." target="_blank" rel="noopener">
           <span class="tape" aria-hidden="true"></span>
-          <figure><span class="idx">04</span><img src="img/world.webp" width="1200" height="800" alt="هدايا وتغليف مخصّص" loading="lazy"></figure>
+          <figure><span class="idx">04</span><img src="img/p-gift.webp" width="1100" height="733" alt="هدية مغلّفة بشريط" loading="lazy"></figure>
           <div class="body">
             <h3 data-en="Gifts and packaging">الهدايا والتغليف</h3>
             <p data-en="Custom gifts and packaging touches that fit your occasion.">هدايا مخصّصة ولمسات تغليف تناسب مناسبتك. الفكرة والكمية والموعد.</p>
@@ -379,10 +463,10 @@
         <p><span class="latin">Samples</span></p>
       </div>
       <div class="strip">
-        <figure class="shot"><img src="img/hoodie.webp" width="1000" height="667" alt="هودي بطباعة" loading="lazy"><figcaption data-en="hoodie">هودي</figcaption></figure>
-        <figure class="shot"><img src="img/palm.webp" width="800" height="800" alt="مجسّم نخلة" loading="lazy"><figcaption data-en="palm model">مجسّم نخلة</figcaption></figure>
-        <figure class="shot"><img src="img/calligraphy.webp" width="760" height="1013" alt="مجسّم بخط عربي" loading="lazy"><figcaption data-en="Arabic script">خط عربي</figcaption></figure>
-        <figure class="shot"><img src="img/horse.webp" width="800" height="800" alt="مجسّم حصان" loading="lazy"><figcaption data-en="horse model">مجسّم حصان</figcaption></figure>
+        <figure class="shot"><img src="img/p-hoodie.webp" width="1000" height="1334" alt="شخص بهودي مطبوع" loading="lazy"><figcaption data-en="hoodie">هودي</figcaption></figure>
+        <figure class="shot"><img src="img/p-3d-mini.webp" width="1000" height="1500" alt="طابعة ثلاثية الأبعاد تطبع قطع صغيرة" loading="lazy"><figcaption data-en="3D printing">طباعة ٣D</figcaption></figure>
+        <figure class="shot"><img src="img/p-mug-enamel.webp" width="1000" height="1500" alt="كوب معدني أبيض" loading="lazy"><figcaption data-en="mugs">أكواب</figcaption></figure>
+        <figure class="shot"><img src="img/p-gift.webp" width="1100" height="733" alt="هدية مغلّفة" loading="lazy"><figcaption data-en="gifts">هدايا</figcaption></figure>
       </div>
       <p class="fine" data-en="Some photos are illustrative samples; availability and material are reviewed before an order is confirmed.">بعض الصور نماذج توضيحية؛ نراجع التوفّر والخامة وإمكانية التنفيذ قبل تأكيد الطلب.</p>
     </div>
@@ -440,6 +524,10 @@
     document.title = en ? 'Lammah World — your idea starts here' : 'لمة وورلد — فكرتك تبدأ هنا';
   });
 })();
+</script>
+<script>
+  (function(){var v=new URLSearchParams(location.search).get('var');
+  document.documentElement.dataset.var=(['1','2','3','4','5'].indexOf(v)>-1)?v:'1';})();
 </script>
 </body>
 </html>
