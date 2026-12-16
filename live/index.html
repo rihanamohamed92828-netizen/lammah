@@ -1,310 +1,382 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>لمة وورلد | طباعة وهدايا</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لمة وورلد | طباعة على الملابس والمجسمات والهدايا</title>
+<meta name="description" content="لمة وورلد — طباعة على الملابس والطباعة ثلاثية الأبعاد وطباعة الأكواب والهدايا والتغليف.">
+<meta name="theme-color" content="#fbf6ea">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Aref+Ruqaa:wght@400;700&family=Almarai:wght@300;400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --cream:#f7efe3; --field:#fbe4ea; --sand:#eee0c7; --paper:#fdf2f4; --ink:#3a2e22; --brown:#9b6232;
-  --olive:#c97d8e; --mint:#fbe4e9; --pink:#f9dde4; --rose:#c97d8e; --red:#b8433a;
-  --line:rgba(58,46,34,.14);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--field);color:var(--ink);font-family:Almarai,system-ui,sans-serif;font-size:14px;line-height:1.8}
-img{display:block;width:100%;height:100%;object-fit:cover}
-a{color:inherit;text-decoration:none}
-h1,h2,h3,.serif{font-family:Amiri,serif;font-weight:700;line-height:1.25}
-.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
-.candy{height:26px;background:repeating-linear-gradient(45deg,var(--red) 0 14px,#fdf7ef 14px 28px)}
-.shipbar{background:var(--field);text-align:center;font-size:12px;padding:6px 10px;border-bottom:1px solid var(--line)}
+  :root{
+    --paper:#fbf6ea;
+    --paper-2:#fffdf6;
+    --ink:#3a2e22;
+    --ink-soft:#7a6a58;
+    --line:#e6dcc9;
+    --rose:#d81b7a;
+    --rose-deep:#a8145c;
+    --mustard:#e8a33d;
+    --tint-pink:#fbe3ec;
+    --tint-green:#e9f3e4;
+    --tint-blue:#e8eff6;
+    --tint-sand:#faf0d6;
+    --wrap:1240px;
+    --pad:clamp(56px,7vw,104px);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Cairo,system-ui,sans-serif;font-size:16px;line-height:1.85;overflow-x:hidden}
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{margin:0;font-family:Amiri,"Times New Roman",serif;font-weight:700;line-height:1.28}
+  p{margin:0}
+  .wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:clamp(18px,4vw,32px)}
+  .eyebrow{display:flex;align-items:center;justify-content:center;gap:10px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-soft);font-weight:600}
+  .eyebrow::before,.eyebrow::after{content:"✦";color:var(--rose);font-size:10px;letter-spacing:0}
+  .pill{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 26px;border-radius:999px;border:1px solid var(--ink);background:transparent;color:var(--ink);font-family:Cairo,sans-serif;font-size:14px;font-weight:600;letter-spacing:.02em;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+  .pill:hover{background:var(--ink);color:var(--paper)}
+  .pill-solid{background:var(--rose);border-color:var(--rose);color:#fff}
+  .pill-solid:hover{background:var(--rose-deep);border-color:var(--rose-deep);color:#fff}
+  .pill svg{width:16px;height:16px}
 
-header{background:var(--field);position:sticky;top:0;z-index:40;border-bottom:1px solid var(--line)}
-.hd{display:flex;align-items:center;gap:26px;height:84px}
-.logo{font-family:Amiri,serif;font-size:34px;font-weight:700;line-height:1;display:flex;align-items:center;gap:9px}
-.logo i{width:16px;height:16px;border-radius:50%;background:var(--red);display:block}
-nav{display:flex;gap:20px;font-size:13px;flex:1}
-nav a{padding:4px 0;border-bottom:1px solid transparent}
-nav a:hover{border-color:var(--ink)}
-.ic{display:flex;gap:14px;align-items:center}
-.ic svg{width:19px;height:19px;stroke:var(--ink);fill:none;stroke-width:1.5}
-.burger{display:none}
+  .announce{background:var(--paper-2);border-bottom:1px solid var(--line);text-align:center;font-size:12px;letter-spacing:.04em;color:var(--ink-soft);padding:9px 16px;position:relative}
+  .announce::before{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:5px;background:repeating-linear-gradient(135deg,var(--rose) 0 6px,var(--paper) 6px 12px)}
 
-.hero{position:relative;height:640px;overflow:hidden}
-.hero img{height:100%}
-.hero .cta{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);background:#fdf7ef;color:var(--ink);border-radius:999px;padding:11px 26px;font-size:13px;box-shadow:0 6px 20px rgba(58,46,34,.15)}
-.hero .cta:hover{background:#fff}
+  header{position:sticky;top:0;z-index:40;background:rgba(251,246,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;gap:clamp(12px,3vw,40px);min-height:70px}
+  .brand{display:inline-flex;align-items:center;gap:9px;font-family:Amiri,serif;font-weight:700;font-size:1.18rem;letter-spacing:.01em;min-height:44px}
+  .brand svg{width:26px;height:26px;color:var(--rose)}
+  nav{display:flex;gap:26px;margin-inline-start:auto;font-size:14px}
+  nav a{padding-block:10px;color:var(--ink-soft);min-height:44px;display:inline-flex;align-items:center}
+  nav a:hover{color:var(--rose)}
+  .tools{display:flex;align-items:center;gap:10px;margin-inline-start:auto}
+  nav + .tools{margin-inline-start:0}
+  .lang{background:none;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;font-family:Cairo,sans-serif;font-size:12px;letter-spacing:.08em;min-height:38px;padding:0 13px;cursor:pointer}
+  .lang:hover{border-color:var(--ink);color:var(--ink)}
 
-.eyebrow{text-align:center;font-size:11px;letter-spacing:3px;color:var(--brown);text-transform:uppercase}
-.eyebrow::before,.eyebrow::after{content:"✦";margin:0 10px;color:var(--red);font-size:9px}
-.sec-title{text-align:center;font-size:clamp(28px,4vw,46px);margin:8px 0 6px}
-.sec-sub{text-align:center;font-size:13px;color:#6b5844}
-.section{padding:44px 0}
-.section.tight{padding:34px 0 44px}
+  .hero{position:relative;min-height:min(88vh,720px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 8%}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(18,10,7,.92) 0%,rgba(18,10,7,.62) 34%,rgba(18,10,7,.18) 62%,rgba(18,10,7,.06) 82%)}
+  .hero-in{position:relative;z-index:2;width:100%;padding-block:clamp(34px,6vw,64px)}
+  .hero .eyebrow{justify-content:flex-start;color:rgba(255,255,255,.85)}
+  .hero .eyebrow::after{display:none}
+  .hero h1{font-size:clamp(2.4rem,6.2vw,4.3rem);margin-block:14px 12px;max-width:16ch;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+  .hero h1 em{font-style:normal;color:#ffd9ea}
+  .hero p{max-width:42ch;font-size:clamp(.95rem,2.4vw,1.06rem);color:rgba(255,255,255,.92);font-weight:300;text-shadow:0 1px 14px rgba(0,0,0,.45)}
+  .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-block-start:clamp(18px,3vw,26px)}
+  .hero .pill{border-color:rgba(255,255,255,.7);color:#fff;background:rgba(255,255,255,.1)}
+  .hero .pill:hover{background:#fff;color:var(--ink)}
+  .hero .pill-solid{background:var(--rose);border-color:var(--rose)}
+  .hero .pill-solid:hover{background:#fff;color:var(--rose-deep)}
+  .hero-phone{font-family:Cairo,sans-serif;font-size:.9rem;letter-spacing:.06em;color:rgba(255,255,255,.85);direction:ltr}
 
-.grid4{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:22px 18px;margin-top:34px}
-.pcard .ph{position:relative;border-radius:9px;overflow:hidden;aspect-ratio:4/5;background:var(--sand)}
-.pcard .ph img{transition:transform .7s ease}
-.pcard:hover .ph img{transform:scale(1.05)}
-.pcard h3{font-size:17px;margin-top:9px;font-weight:700}
-.pcard .price{font-size:12px;color:#6b5844;margin:1px 0 8px}
-.pcard .btn{display:block;text-align:center;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:7px 10px;background:transparent}
-.pcard .btn:hover{background:var(--ink);color:var(--cream);border-color:var(--ink)}
-.center{text-align:center;margin-top:30px}
-.pill{display:inline-block;background:var(--brown);color:#fdf7ef;border-radius:999px;padding:11px 30px;font-size:13px}
-.pill:hover{background:var(--ink)}
+  section{padding-block:var(--pad)}
+  .head{text-align:center;max-width:640px;margin:0 auto clamp(30px,4vw,48px)}
+  .head h2{font-size:clamp(1.9rem,4.4vw,3rem);margin-block:14px 12px}
+  .head p{color:var(--ink-soft);font-size:.98rem}
 
-.band{background:var(--field);border-top:6px solid transparent;border-bottom:6px solid transparent;border-image:repeating-linear-gradient(45deg,var(--red) 0 10px,#fdf7ef 10px 20px) 6}
-.band h2{text-align:center;font-size:clamp(30px,4.6vw,54px);padding:26px 12px 0}
-.band h2 em{font-style:italic;color:var(--brown)}
-.strip{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin:22px 0 0}
-.strip .im{aspect-ratio:4/3;overflow:hidden}
-.strip .im img{transition:transform .8s ease}
-.strip .im:hover img{transform:scale(1.06)}
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,24px)}
+  .card{display:flex;flex-direction:column;background:transparent}
+  .card figure{margin:0;border-radius:10px;overflow:hidden;background:var(--tint-sand);aspect-ratio:4/5}
+  .card img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover img{transform:scale(1.03)}
+  .card h3{font-size:1.14rem;margin-block:14px 6px}
+  .card p{color:var(--ink-soft);font-size:.86rem;line-height:1.75;margin-block-end:14px}
+  .card .pill{width:100%;margin-block-start:auto;min-height:44px;font-size:13px}
+  .custom-line{text-align:center;margin-block-start:clamp(24px,3vw,36px);color:var(--ink-soft);font-size:.92rem}
+  .custom-line a{color:var(--rose);border-bottom:1px solid rgba(216,27,122,.4);padding-block:6px;display:inline-block}
+  .custom-line a:hover{border-color:var(--rose)}
 
-.coll{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:22px}
-.coll a{position:relative;border-radius:9px;overflow:hidden;aspect-ratio:3/2;display:block;background:var(--sand)}
-.coll span{position:absolute;inset-inline-start:12px;bottom:10px;font-size:13px;color:var(--ink);background:#fdf7efdd;border-radius:999px;padding:5px 13px}
+  .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:0}
+  .strip figure{margin:0;aspect-ratio:1/1;overflow:hidden;background:var(--tint-sand)}
+  .strip img{width:100%;height:100%;object-fit:cover}
+  .strip-note{text-align:center;color:var(--ink-soft);font-size:.78rem;max-width:52ch;margin:18px auto 0;line-height:1.8}
+  .strip-cta{text-align:center;margin-block-start:clamp(20px,3vw,30px)}
 
-.duo{display:grid;grid-template-columns:0.9fr 1.6fr;gap:34px;align-items:center;padding:44px 20px}
-.duo .lead{text-align:center}
-.duo .lead .art{width:88px;margin:0 auto 12px}
-.duo h2{font-size:clamp(28px,3.4vw,42px);margin:6px 0 8px}
-.duo p{font-size:13px;color:#6b5844;max-width:30ch;margin:0 auto 14px}
-.duo .eyebrow{font-size:10px;letter-spacing:2px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.grid3 .pcard h3{font-size:15px}
-.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-@media(max-width:760px){.grid2{grid-template-columns:repeat(2,1fr)}}
+  .svc{padding-block:clamp(44px,6vw,84px)}
+  .svc .inner{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(22px,4vw,56px);align-items:center}
+  .svc .copy .eyebrow{justify-content:flex-start;margin-block-end:10px}
+  .svc .copy .eyebrow::after{display:none}
+  .svc h3{font-size:clamp(1.6rem,3.4vw,2.35rem);margin-block-end:12px}
+  .svc p{color:#5f5245;font-size:.94rem;max-width:36ch;margin-block-end:20px}
+  .svc .shots{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.6vw,16px)}
+  .svc .shots figure{margin:0;border-radius:10px;overflow:hidden;aspect-ratio:3/4;background:var(--paper-2)}
+  .svc .shots img{width:100%;height:100%;object-fit:cover}
+  .svc .shots.single{grid-template-columns:1fr}
+  .svc .shots.single figure{aspect-ratio:16/9}
+  .t-pink{background:var(--tint-pink)}
+  .t-green{background:var(--tint-green)}
+  .t-blue{background:var(--tint-blue)}
+  .t-sand{background:var(--tint-sand)}
 
-.gingham{background:
-  repeating-linear-gradient(0deg,rgba(201,125,134,.22) 0 18px,transparent 18px 36px),
-  repeating-linear-gradient(90deg,rgba(201,125,134,.22) 0 18px,transparent 18px 36px),var(--pink)}
-.matcha{background:
-  radial-gradient(circle at 12% 20%,rgba(172,181,126,.35) 0 2px,transparent 2px) 0 0/60px 60px,var(--mint)}
-.beans{background:
-  radial-gradient(ellipse at 20% 30%,rgba(155,98,50,.13) 0 3px,transparent 4px) 0 0/70px 70px,var(--field)}
+  .ticker{overflow:hidden;border-block:1px solid var(--line);background:var(--paper-2);padding-block:9px}
+  .ticker-in{display:flex;gap:34px;width:max-content;animation:slide 34s linear infinite;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft);white-space:nowrap}
+  .ticker-in span::after{content:"✦";color:var(--rose);margin-inline-start:34px}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(50%)}}
+  @media(prefers-reduced-motion:reduce){.ticker-in{animation:none}}
 
-.marquee{overflow:hidden;background:var(--rose);color:#fdf7ef;padding:7px 0;font-size:12px}
-.mq{display:flex;gap:26px;white-space:nowrap;animation:mq 30s linear infinite}
-.mq span::after{content:"✦";margin-inline-start:26px;font-size:8px;vertical-align:middle}
-@keyframes mq{from{transform:translateX(0)}to{transform:translateX(50%)}}
-.marquee.brown{background:var(--brown)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);text-align:center}
+  .step .n{display:block;font-family:Amiri,serif;font-size:1.6rem;color:var(--rose);margin-block-end:6px}
+  .step h4{margin:0 0 6px;font-family:Amiri,serif;font-size:1.12rem}
+  .step p{color:var(--ink-soft);font-size:.86rem;max-width:28ch;margin-inline:auto}
 
-.rowhead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px}
+  .band{position:relative;background:
+    radial-gradient(circle at 20% 20%,rgba(216,27,122,.10),transparent 40%),
+    radial-gradient(circle at 80% 70%,rgba(232,163,61,.14),transparent 42%),
+    var(--tint-pink)}
+  .quote{background:var(--paper-2);border-radius:14px;max-width:660px;margin-inline:auto;padding:clamp(30px,5vw,52px);text-align:center;box-shadow:0 20px 44px -34px rgba(58,46,34,.4)}
+  .quote h2{font-size:clamp(1.7rem,3.6vw,2.5rem);margin-block:12px 10px}
+  .quote p{color:var(--ink-soft);font-size:.94rem;margin-block-end:22px}
+  .quote .phone{display:block;margin-block-start:14px;font-size:.86rem;letter-spacing:.08em;color:var(--ink-soft);direction:ltr}
 
-.since{padding:46px 20px;background:var(--field)}
-.since .card{max-width:620px;margin:0 auto;background:var(--paper);border-radius:10px;padding:34px 30px;text-align:center}
-.since p{font-family:Amiri,serif;font-size:clamp(18px,2.4vw,24px);line-height:1.7}
-.since .foot-note{font-size:10px;letter-spacing:2px;color:var(--brown);margin-top:16px}
+  footer{background:var(--paper-2);border-top:1px solid var(--line);padding-block:clamp(34px,5vw,54px) 26px;text-align:center}
+  .foot .brand{justify-content:center;margin-block-end:8px}
+  .foot p{color:var(--ink-soft);font-size:.85rem}
+  .foot-links{display:flex;justify-content:center;flex-wrap:wrap;gap:22px;margin-block:20px 18px;font-size:.86rem}
+  .foot-links a{color:var(--ink-soft);min-height:44px;display:inline-flex;align-items:center}
+  .foot-links a:hover{color:var(--rose)}
+  .foot small{color:#9a8b7a;font-size:.76rem}
 
-.feat{background:var(--field);padding:44px 0}
-.feat h2{text-align:center;font-size:clamp(24px,3.2vw,40px)}
-.chips{display:flex;gap:14px;overflow:hidden;margin-top:20px}
-.chips .track{display:flex;gap:14px;animation:mq 34s linear infinite}
-.chips b{width:104px;height:104px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font-size:11px;text-align:center;flex:0 0 auto;border:1px solid var(--line);padding:8px;font-weight:400}
+  .fab{position:fixed;inset-block-end:18px;inset-inline-start:18px;z-index:50;display:none;width:52px;height:52px;border-radius:50%;background:var(--rose);color:#fff;place-content:center;box-shadow:0 12px 24px -12px rgba(168,20,92,.7)}
+  .fab svg{width:24px;height:24px}
 
-footer{background:var(--field);padding:40px 0 30px;text-align:center}
-footer h3{font-size:17px;margin-bottom:10px}
-.fl{display:flex;gap:18px;justify-content:center;font-size:12px;flex-wrap:wrap}
-.sub{display:flex;max-width:330px;margin:12px auto 0;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--paper)}
-.sub input{flex:1;border:0;background:transparent;padding:10px 12px;font-family:inherit;font-size:12px;color:var(--ink)}
-.sub button{border:0;background:transparent;padding:0 14px;cursor:pointer}
-.sub svg{width:15px;height:15px;stroke:var(--ink);fill:none;stroke-width:1.6}
-.fnote{font-size:11px;color:#6b5844;margin-top:26px}
+  @media(max-width:900px){
+    .cards{grid-template-columns:1fr 1fr}
+    .svc .inner{grid-template-columns:1fr}
+    .svc .copy p{max-width:none}
+    .steps{grid-template-columns:1fr;gap:26px}
+    nav{display:none}
+    .hero{min-height:min(78vh,600px)}
+    .fab{display:grid}
+    .strip{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:560px){
+    body{font-size:15px}
+    .cards{grid-template-columns:1fr}
+    .card figure{aspect-ratio:1/1}
+    .svc .shots figure{aspect-ratio:1/1}
+    .hero-actions .pill{flex:1 1 auto}
+    .hero-phone{width:100%}
+  }
 
-.fab{position:fixed;inset-inline-start:16px;bottom:16px;z-index:60;background:var(--brown);color:#fdf7ef;border-radius:999px;padding:12px 18px;font-size:13px;display:flex;align-items:center;gap:8px;box-shadow:0 10px 24px rgba(58,46,34,.25)}
-.fab svg{width:18px;height:18px;fill:#fdf7ef}
+  /* collage hero */
+  .hero{position:relative;background:linear-gradient(180deg,#fdf3e6 0%,#fbe8ef 100%);color:var(--ink);overflow:hidden;min-height:0;display:block}
+  .hero::after{display:none}
+  .hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(18px,4vw,48px);align-items:center;padding-block:clamp(28px,5vw,64px)}
+  .hero .eyebrow{justify-content:flex-start;color:var(--ink-soft)}
+  .hero h1{color:var(--rose-deep);font-size:clamp(2.3rem,5.6vw,4rem);margin-block:12px 14px;max-width:14ch;text-shadow:none}
+  .hero h1 em{color:var(--rose)}
+  .hero p{color:#5f5245;max-width:40ch;font-size:clamp(.95rem,2.2vw,1.04rem);font-weight:400;text-shadow:none}
+  .hero-actions{margin-block-start:clamp(18px,3vw,26px)}
+  .hero .pill{border-color:var(--rose-deep);color:var(--rose-deep);background:transparent}
+  .hero .pill:hover{background:var(--rose-deep);color:#fff}
+  .hero .pill-solid{background:var(--rose);border-color:var(--rose);color:#fff}
+  .hero .pill-solid:hover{background:var(--rose-deep);border-color:var(--rose-deep)}
+  .hero-phone{color:var(--ink-soft)}
+  .collage{position:relative;aspect-ratio:1/1;min-height:320px}
+  .cl{position:absolute;margin:0;background:#fff;padding:8px;border-radius:6px;box-shadow:0 16px 34px -22px rgba(58,46,34,.55)}
+  .cl img{width:100%;height:100%;object-fit:cover;border-radius:3px}
+  .cl::before{content:"";position:absolute;inset-block-start:-11px;inset-inline-start:50%;transform:translateX(-50%) rotate(-3deg);width:62px;height:20px;background:rgba(232,163,61,.45);border-radius:2px}
+  .cl1{width:46%;height:56%;inset-block-start:2%;inset-inline-start:2%;transform:rotate(-6deg)}
+  .cl2{width:40%;height:46%;inset-block-start:0;inset-inline-end:4%;transform:rotate(5deg)}
+  .cl3{width:42%;height:48%;inset-block-end:4%;inset-inline-start:12%;transform:rotate(4deg)}
+  .cl4{width:38%;height:42%;inset-block-end:0;inset-inline-end:2%;transform:rotate(-5deg)}
+  .st{position:absolute;color:var(--mustard);font-size:clamp(20px,2.6vw,30px);line-height:1}
+  .st1{inset-block-start:44%;inset-inline-start:0}
+  .st2{inset-block-start:6%;inset-inline-start:52%;color:var(--rose)}
+  .st3{inset-block-end:8%;inset-inline-end:46%;color:var(--rose)}
+  .cl-badge{position:absolute;inset-block-start:38%;inset-inline-end:-2%;width:clamp(84px,10vw,112px);height:clamp(84px,10vw,112px);border-radius:50%;background:var(--rose);color:#fff;display:grid;place-content:center;text-align:center;font-family:Amiri,serif;font-size:clamp(.8rem,1.4vw,1rem);line-height:1.3;transform:rotate(8deg);box-shadow:0 14px 26px -16px rgba(168,20,92,.8);border:3px solid #fff}
+  @media(max-width:900px){
+    .hero-in{grid-template-columns:1fr}
+    .collage{order:-1;aspect-ratio:4/3.4;min-height:300px;margin-block-end:8px}
+    .hero .eyebrow,.hero h1,.hero p{max-width:none}
+  }
 
-@media(max-width:900px){
-  nav,.shipbar{display:none}
-  .burger{display:grid;place-items:center;width:34px;height:34px}
-  .hero{height:440px}
-  .grid4{grid-template-columns:repeat(2,1fr)}
-  .grid3{grid-template-columns:repeat(2,1fr)}
-  .strip{grid-template-columns:repeat(2,1fr)}
-  .coll{grid-template-columns:repeat(2,1fr)}
-  .duo{grid-template-columns:1fr;padding:30px 16px;gap:20px}
-  .duo .lead{order:-1}
-  .sec-title{font-size:26px}
-  .since .card{padding:24px 18px}
-  .chips b{width:84px;height:84px;font-size:10px}
-}
-.reveal{transition:.7s ease}
+  @media(max-width:560px){
+    .hero h1{font-size:clamp(1.95rem,8.6vw,2.6rem);max-width:100%}
+    .hero .eyebrow{font-size:10px;letter-spacing:.16em}
+    .hero-actions{gap:10px}
+    .hero-actions .pill{flex:1 1 100%}
+    .hero-phone{width:100%;text-align:center}
+    .collage{min-height:260px}
+  }
 
-.doodle{pointer-events:none}
-.hero-scrim{position:absolute;inset:0;background:linear-gradient(to left,rgba(48,29,20,.74) 0%,rgba(48,29,20,.46) 34%,rgba(48,29,20,.08) 66%,rgba(48,29,20,0) 82%)}
-.hero-copy{position:absolute;top:0;right:0;left:0;z-index:2;padding:54px 62px 0;text-align:right;color:#fdf7ef}
-.hero-copy h1{margin:0 0 10px;font-size:clamp(36px,5.2vw,68px);line-height:1.08;text-shadow:0 2px 22px rgba(34,20,12,.5)}
-.hero-copy p{margin:0;font-size:clamp(15px,1.9vw,23px);font-weight:700;line-height:1.5;opacity:.96;text-shadow:0 1px 14px rgba(34,20,12,.55)}
-.hero{position:relative}
-.hero-arrow{position:absolute;bottom:104px;left:calc(50% + 26px);width:126px;height:94px;opacity:1;transform:scaleX(-1);filter:drop-shadow(0 0 2px rgba(253,247,239,.95)) drop-shadow(0 1px 6px rgba(58,46,34,.35))}
-.sec-title{position:relative;display:inline-block}
-.title-underline{position:absolute;right:0;left:0;bottom:-12px;width:100%;height:16px}
-.divider{max-width:var(--wrap,1240px);margin:0 auto;padding:0 24px}
-.squiggle{display:block;width:100%;height:22px;margin:26px 0;opacity:.75}
-.mark1{position:absolute;top:-30px;right:10px;width:42px;height:42px;transform:scaleY(-1)}
-@media(max-width:760px){.hero-arrow{display:block;width:84px;height:62px;bottom:78px;left:calc(50% + 2px)}.hero-copy{padding:28px 22px 0}.hero-copy h1{font-size:clamp(30px,8vw,40px)}.hero-scrim{background:linear-gradient(to bottom,rgba(48,29,20,.78) 0%,rgba(48,29,20,.42) 30%,rgba(48,29,20,.06) 58%,rgba(48,29,20,0) 78%)}#shop{padding-top:10px}section[id]{scroll-margin-top:104px}.squiggle{margin:10px 0 6px}}
+  /* version A: full-bleed hero */
+  .hero{position:relative;min-height:min(82vh,680px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#2a1a1a}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 8%}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(18,10,7,.92) 0%,rgba(18,10,7,.62) 34%,rgba(18,10,7,.18) 62%,rgba(18,10,7,.06) 82%)}
+  .hero-in{position:relative;z-index:2;display:block;width:100%;padding-block:clamp(34px,6vw,64px)}
+  .hero .eyebrow{justify-content:flex-start;color:rgba(255,255,255,.85)}
+  .hero h1{color:#fff;max-width:16ch;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+  .hero h1 em{color:#ffd9ea}
+  .hero p{color:rgba(255,255,255,.92);text-shadow:0 1px 14px rgba(0,0,0,.45)}
+  .hero .pill{border-color:rgba(255,255,255,.7);color:#fff;background:rgba(255,255,255,.1)}
+  .hero .pill:hover{background:#fff;color:var(--rose-deep)}
+  .hero .pill-solid{background:var(--rose);border-color:var(--rose);color:#fff}
+  .hero-phone{color:rgba(255,255,255,.85)}
 
-.sec-title{position:relative}
-.star1{position:absolute;top:-16px;inset-inline-end:-28px;width:26px;height:26px;pointer-events:none;overflow:visible}
-.circ{position:relative;display:inline-block}
-.circ>svg{position:absolute;inset:-10px -18px;width:calc(100% + 36px);height:calc(100% + 20px);pointer-events:none;overflow:visible}
-.ph{position:relative}
-.tape{position:absolute;top:8px;inset-inline-start:12px;width:92px;height:22px;background:rgba(248,207,218,.82);transform:rotate(-11deg);z-index:4;box-shadow:0 1px 2px rgba(58,46,34,.10);clip-path:polygon(0 12%,4% 0,96% 3%,100% 22%,97% 92%,92% 100%,6% 97%,0 78%)}
-.tape::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.28) 0 3px,transparent 3px 7px)}
-.cap{position:absolute;bottom:8px;inset-inline-start:9px;z-index:4;font-family:ui-monospace,Menlo,monospace;font-size:9.5px;letter-spacing:.08em;background:#fdf7efdd;color:#6b5844;padding:2px 6px;border-radius:3px}
-.note{font-family:'Aref Ruqaa',Amiri,serif;font-size:19px;color:#9b6232;transform:rotate(-2.5deg);display:block;margin:12px 0 0;text-align:start}
-@media(max-width:760px){.star1{top:-12px;inset-inline-end:-18px;width:20px;height:20px}.cap{font-size:9px}}
+.cards.five{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:1100px){.cards.five{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.cards.five{grid-template-columns:1fr}}
+.ideas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,20px)}
+@media(max-width:860px){.ideas{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.ideas{grid-template-columns:1fr}}
+.idea{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.idea .n{font-size:10px;letter-spacing:.2em;color:var(--rose);font-weight:600}
+.idea h3{font-size:1.04rem;margin-block:7px 5px}
+.idea p{color:var(--ink-soft);font-size:.85rem;line-height:1.7}
+.pieces{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-block-start:18px}
+.pieces span{border:1px solid var(--line);background:var(--paper-2);border-radius:999px;padding:9px 20px;font-size:13.5px}
+.pghero{background:linear-gradient(180deg,var(--paper-2) 0%,var(--tint-pink) 100%);text-align:center;padding-block:clamp(44px,6vw,74px)}
+.pghero h1{font-size:clamp(1.9rem,4.6vw,3rem);color:var(--rose-deep)}
+.pghero p{color:#5f5245;max-width:58ch;margin:14px auto 0;font-size:.98rem}
+.prose{max-width:820px;margin-inline:auto;padding-block:clamp(34px,5vw,60px)}
+.prose h2{font-size:clamp(1.2rem,2.5vw,1.55rem);margin-block:26px 8px;color:var(--rose-deep)}
+.prose p{color:#5f5245;margin-block-end:10px}
+.prose .q{font-weight:700;color:var(--ink);margin-block-start:22px}
+.prose .soft{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-block:18px}
+.prose .soft h2{font-size:1.06rem;margin-block:0 6px}
+.prose .updated{font-size:.8rem;color:var(--ink-soft);margin-block-start:24px}
+.cta-row{text-align:center;margin-block-start:30px}
+.navp{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-block-start:34px}
+.navp a{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:12.5px;color:var(--ink-soft)}
+.navp a:hover{border-color:var(--rose);color:var(--rose-deep)}
+.foot-links{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-block:18px 10px}
+.hero::after{display:block;content:"";position:absolute;inset:0;background:linear-gradient(to left,rgba(20,11,8,.9) 0%,rgba(20,11,8,.74) 34%,rgba(20,11,8,.34) 62%,rgba(20,11,8,.1) 88%)}
+.hero h1,.hero p,.hero .eyebrow,.hero-phone{text-shadow:0 2px 18px rgba(0,0,0,.55)}
+.objgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(18px,3.4vw,44px);align-items:center}
+@media(max-width:820px){.objgrid{grid-template-columns:1fr}}
+.objgrid figure{margin:0;border-radius:14px;overflow:hidden;background:var(--tint-sand);aspect-ratio:4/5}
+.objgrid figure img{width:100%;height:100%;object-fit:cover}
+.objitem{padding-block:16px;border-bottom:1px solid var(--line)}
+.objitem:last-child{border-bottom:0}
+.objitem .n{font-size:10px;letter-spacing:.2em;color:var(--rose);font-weight:600}
+.objitem h4{margin:6px 0 4px;font-family:Amiri,serif;font-size:1.14rem;font-weight:700}
+.objitem p{color:var(--ink-soft);font-size:.87rem;line-height:1.75}
 </style>
 </head>
 <body>
-
-<div class="candy"></div>
-<div class="shipbar">الطلبات كلها على واتساب 055 965 4906 · الطلب على واتساب</div>
+<div class="announce">كل الطلبات على واتساب · <span dir="ltr">055 965 4906</span></div>
 
 <header>
-  <div class="wrap hd">
-    <a class="logo" href="#top">لمة<i></i></a>
-    <nav>
-      <a href="#top">الرئيسية</a>
-      <a href="#shop">المتجر</a>
-      <a href="#about">عن لمة</a>
-      <a href="#faq">أسئلة</a>
-      <a href="#faq">الاستبدال</a>
-      <a href="https://wa.me/966559654906">تواصل</a>
-    </nav>
-    <div class="ic">
-      <a class="burger" href="#shop" aria-label="القائمة"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="لمة وورلد"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3.2 36.8 20 20 36.8 3.2 20Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.4 12.8v12.6h9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg><span>لمة وورلد</span></a>
+    <nav><a href="index.html">الرئيسية</a><a href="index.html#services">الخدمات</a><a href="index.html#samples">نماذج</a><a href="index.html#ideas">أفكار</a><a href="index.html#objects">مجسمات</a><a href="how-to-order.html">طريقة الطلب</a></nav>
+    <div class="tools">
+      <a class="pill pill-solid" href="https://wa.me/966559654906" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.2 15.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.2 8.2 0 0 1 12 3.8Zm-3.1 4c-.2 0-.5.1-.7.3-.3.3-.8.8-.8 1.9 0 1.1.8 2.2 1 2.4.1.2 1.6 2.5 3.9 3.4 1.9.8 2.3.6 2.7.6.4 0 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1 0-.1-.2-.2-.4-.3l-1.4-.7c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.7-1a6.4 6.4 0 0 1-1.2-1.5c-.1-.2 0-.3.1-.4l.4-.5c.1-.2.1-.3 0-.5l-.6-1.5c-.2-.4-.3-.4-.5-.4Z"/></svg><span>واتساب</span></a>
     </div>
   </div>
 </header>
+<section class="hero">
+  <img decoding="async" src="img/l-hero.webp" alt="تيشيرت مطبوع من لمة وورلد">
+  <div class="hero-in wrap">
+    <div class="eyebrow">طباعة مخصّصة · هدايا · مجسّمات</div>
+    <h1>فكرتك <em>تبدأ</em> هنا</h1>
+    <p>نطبع على الملابس والأكواب، نعمل المجسّمات، ونغلّف الهدايا. تفاصيل تشبهك من أول قطعة لآخر تفصيلة.</p>
+    <div class="hero-actions">
+      <a class="pill pill-solid" href="https://wa.me/966559654906" target="_blank" rel="noopener">اطلب على واتساب</a>
+      <a class="pill" href="#services">شوف الخدمات</a>
+      <span class="hero-phone" dir="ltr">055 965 4906</span>
+    </div>
+  </div>
+</section>
 
-<div class="hero" id="top">
-  <img decoding="async" src="img/l-hero.webp" alt="تيشيرت مطبوع على شخص في نور طبيعي">
-  <div class="hero-scrim"></div>
-  <div class="hero-copy"><h1>مختارات لمة</h1><p>تيشيرتات وأكواب ومجسمات وتغليف</p></div>
-  <a class="cta" href="#shop">شوف المختارات</a><svg class="doodle hero-arrow" viewBox="0 0 120 90" aria-hidden="true"><path d="M8 6C22 40 52 62 96 66" fill="none" stroke="#c97d8e" stroke-width="3.4" stroke-linecap="round"/><path d="M84 56c6 4 11 8 14 12-5 3-9 6-12 10" fill="none" stroke="#c97d8e" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-</div>
-
-<div class="divider"><svg class="doodle squiggle" viewBox="0 0 400 24" aria-hidden="true" preserveAspectRatio="none"><path d="M2 12c14-9 28-9 42 0s28 9 42 0 28-9 42 0 28 9 42 0 28-9 42 0 28 9 42 0 28-9 42 0 28 9 42 0" fill="none" stroke="#c97d8e" stroke-width="2.4" stroke-linecap="round"/></svg></div><section class="section" id="shop">
+<section id="services">
   <div class="wrap">
-    <h2 class="sec-title">مختارات لمة<svg class="star1" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5c1 7 3 10 10 11-7 1-9 4-10 11-1-7-3-10-10-11 7-1 9-4 10-11z" fill="none" stroke="#c97d8e" stroke-width="2" stroke-linejoin="round"/></svg><svg class="doodle title-underline" viewBox="0 0 220 18" aria-hidden="true" preserveAspectRatio="none"><path d="M4 12c40-8 92-9 212-5" fill="none" stroke="#c97d8e" stroke-width="3" stroke-linecap="round"/><path d="M10 16c46-7 96-8 196-4" fill="none" stroke="#c97d8e" stroke-width="1.6" stroke-linecap="round" opacity=".65"/></svg></h2>
-    <p class="sec-sub">تيشيرتات وأكواب ومجسمات وتغليف، كلها بتتعمل على طلبك.</p>
-    <div class="grid3" style="grid-template-columns:repeat(2,minmax(0,1fr))"><svg class="doodle mark1" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30c6-12 12-18 24-22" fill="none" stroke="#c97d8e" stroke-width="2.2" stroke-linecap="round"/><path d="M26 6c3 1 5 2 7 4-2 2-3 4-4 6" fill="none" stroke="#c97d8e" stroke-width="2.2" stroke-linecap="round"/></svg>
-      <article class="pcard"><div class="ph"><img decoding="async" src="img/l-tee.webp" alt="تيشيرت مطبوع"></div><h3>تيشيرت مطبوع</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906">اطلب على واتساب</a></article>
-      
-      <article class="pcard"><div class="ph"><img decoding="async" src="img/l-mugs.webp" alt="طقم أكواب ملوّن"></div><h3>طقم أكواب ملوّن</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906">اطلب على واتساب</a></article>
-      <article class="pcard"><div class="ph"><img decoding="async" src="img/l-obj.webp" alt="شمعة مطبوعة"></div><h3>شمعة</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906">اطلب على واتساب</a></article>
-      <article class="pcard"><div class="ph"><img decoding="async" src="img/l-gift.webp" alt="هدية بشريطة"><span class="tape" aria-hidden="true"></span></div><h3>هدية بشريطة</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906">اطلب على واتساب</a></article>
-      
+    <div class="head">
+      <div class="eyebrow">Services</div>
+      <h2>خمس خدمات. ورشة واحدة.</h2>
+      <p>اضغط الخدمة، ويفتح واتساب نكمل عليه التفاصيل.</p>
     </div>
-    <div class="center"><a class="pill" href="https://wa.me/966559654906">اطلب من لمة</a></div>
+    <div class="cards five"><a class="card" href="https://wa.me/966559654906" target="_blank" rel="noopener"><figure><img decoding="async" src="img/l-print.webp" alt="طباعة على الملابس"></figure><h3>طباعة على الملابس</h3><p>تيشيرتات، هوديز وقطع مخصّصة. أرسل التصميم واللون والمقاس والكمية.</p><span class="pill">اطلب على واتساب</span></a><a class="card" href="https://wa.me/966559654906" target="_blank" rel="noopener"><figure><img decoding="async" src="img/l-obj.webp" alt="الطباعة ثلاثية الأبعاد"></figure><h3>الطباعة ثلاثية الأبعاد</h3><p>مجسّمات وقطع حسب الطلب. أرسل صورة أو ملف التصميم والأبعاد والاستخدام.</p><span class="pill">اطلب على واتساب</span></a><a class="card" href="https://wa.me/966559654906" target="_blank" rel="noopener"><figure><img decoding="async" src="img/l-mugs.webp" alt="طباعة على الأكواب"></figure><h3>طباعة على الأكواب</h3><p>أكواب بتصميمك للأفراد والمناسبات والهدايا. أخبرنا بالتصميم والعدد.</p><span class="pill">اطلب على واتساب</span></a><a class="card" href="https://wa.me/966559654906" target="_blank" rel="noopener"><figure><img decoding="async" src="img/l-gift.webp" alt="الهدايا والتغليف"></figure><h3>الهدايا والتغليف</h3><p>هدايا مخصّصة ولمسات تغليف تناسب مناسبتك. شاركنا فكرتك والكمية والموعد.</p><span class="pill">اطلب على واتساب</span></a><a class="card" href="https://wa.me/966559654906" target="_blank" rel="noopener"><figure><img decoding="async" src="img/l-tees.webp" alt="طلبات خاصة للمشاريع"></figure><h3>طلبات خاصة للمشاريع</h3><p>فكرة مختلفة أو كمية خاصة؟ أرسل متطلباتك ونراجع معك إمكانية التنفيذ.</p><span class="pill">اطلب على واتساب</span></a></div>
   </div>
 </section>
 
-<section class="band reveal">
-  <div class="eyebrow">لمة على الطبيعة</div>
-  <h2>قطع <span class="circ"><em>تبقى معاك</em><svg viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="150" cy="46" rx="143" ry="37" fill="none" stroke="#c97d8e" stroke-width="3" stroke-linecap="round" transform="rotate(-2 150 46)"/><path d="M18 60c60 20 200 22 264 6" fill="none" stroke="#c97d8e" stroke-width="1.4" opacity=".5" stroke-linecap="round"/></svg></span> كل يوم</h2>
-  <div class="strip">
-    <div class="im"><img decoding="async" src="img/l-mugs.webp" alt="أكواب مطبوعة"></div>
-    <div class="im"><img decoding="async" src="img/l-gift.webp" alt="تيشيرت مطبوع"></div>
-  </div>
-  <div class="center" style="padding-bottom:30px"><a class="pill" href="https://wa.me/966559654906">اطلب من لمة</a></div>
-</section>
-
-<section class="section tight">
+<section id="samples">
   <div class="wrap">
-    <h2 class="sec-title" style="text-align:start">تسوّق حسب الخدمة</h2>
-    <div class="coll">
-      <a href="https://wa.me/966559654906"><img decoding="async" src="img/l-tee.webp" alt="تيشيرتات مطبوعة"><span>طباعة على الملابس</span></a>
-      <a href="https://wa.me/966559654906"><img decoding="async" src="img/l-mug.webp" alt="طباعة على الأكواب"><span>طباعة على الأكواب</span></a>
-      <a href="https://wa.me/966559654906"><img decoding="async" src="img/l-obj.webp" alt="شمعة مطبوعة"><span>شمعة مطبوعة</span></a>
-      <a href="https://wa.me/966559654906"><img decoding="async" src="img/l-gift.webp" alt="هدايا وتغليف"><span>هدايا وتغليف</span></a>
+    <div class="head">
+      <div class="eyebrow">Samples</div>
+      <h2>اختر نقطة البداية</h2>
+      <p>نماذج الملابس: تصوّرات توضيحية للتصاميم، وليست صور منتجات جاهزة. تُراجع الخامة والمقاس ومكان الطباعة قبل التأكيد.</p>
     </div>
+    <div class="cards" style="grid-template-columns:repeat(3,minmax(0,1fr))"><a class="card" href="https://wa.me/966559654906" target="_blank" rel="noopener"><figure><img decoding="async" src="img/l-tee.webp" alt="تيشيرت بطباعة فنية"></figure><h3>تيشيرت بطباعة فنية</h3><p>مساحة لفكرتك ورسمتك، مطبوعة على قطعة مريحة.</p><span class="pill">اطلب على واتساب</span></a><a class="card" href="https://wa.me/966559654906" target="_blank" rel="noopener"><figure><img decoding="async" src="img/l-tees.webp" alt="تشكيلة قطع مطبوعة"></figure><h3>تشكيلة قطع مطبوعة</h3><p>أكثر من تصميم في طلب واحد، بمقاسات وألوان مختلفة.</p><span class="pill">اطلب على واتساب</span></a><a class="card" href="https://wa.me/966559654906" target="_blank" rel="noopener"><figure><img decoding="async" src="img/l-print.webp" alt="طبعة كبيرة على الصدر"></figure><h3>طبعة كبيرة على الصدر</h3><p>رسمة واضحة بتفاصيل دقيقة وألوان ثابتة.</p><span class="pill">اطلب على واتساب</span></a></div>
   </div>
 </section>
 
-<div class="marquee"><div class="mq">
-  <span>طباعة حسب الطلب</span><span>هدايا وتغليف</span><span>مجسمات</span><span>أكواب</span><span>تيشيرتات</span><span>طباعة حسب الطلب</span><span>هدايا وتغليف</span><span>مجسمات</span><span>أكواب</span><span>تيشيرتات</span>
-</div></div>
-
-
-
-<section class="matcha reveal">
-  <div class="duo wrap">
-    <div class="lead">
-      <svg class="art" viewBox="0 0 100 100"><path d="M22 40h44v26a14 14 0 0 1-14 14H36a14 14 0 0 1-14-14z" fill="#fbf6f0" stroke="#3a2e22" stroke-width="2"/><path d="M66 46h8a8 8 0 0 1 0 16h-8" fill="none" stroke="#3a2e22" stroke-width="2"/><path d="M34 30c2-6 8-6 10 0M50 30c2-6 8-6 10 0" stroke="#3a2e22" stroke-width="2" fill="none"/></svg>
-      <div class="eyebrow">على الأكواب</div>
-      <h2>لمة على الأكواب</h2>
-      <p>كوب بيبدأ يومك، ومطبوع بتصميمك على طول.</p>
-      <a class="pill" href="https://wa.me/966559654906">اطلب أكواب</a>
-    </div>
-    <div class="grid3">
-      <article class="pcard"><div class="ph"><img decoding="async" src="img/l-mug.webp" alt="كوب مطبوع"></div><h3>كوب مطبوع بتصميمك</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906">اطلب على واتساب</a></article>
-      <article class="pcard"><div class="ph"><img decoding="async" src="img/l-mugs.webp" alt="كوب ميناء مطبوع"></div><h3>أكواب مطبوعة</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906">اطلب على واتساب</a></article>
-      <article class="pcard"><div class="ph"><img decoding="async" src="img/l-green.webp" alt="كوب بطباعة كاملة"></div><h3>كوب بطباعة كاملة</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906">اطلب على واتساب</a></article>
-    </div>
-  </div>
-</section>
-
-<div class="marquee brown"><div class="mq">
-  <span>طباعة على الملابس</span><span>مجسمات ثلاثية الأبعاد</span><span>أكواب</span><span>هدايا وتغليف</span><span>طباعة على الملابس</span><span>مجسمات ثلاثية الأبعاد</span><span>أكواب</span><span>هدايا وتغليف</span>
-</div></div>
-
-<section class="beans reveal">
-  <div class="wrap section">
-    <div class="rowhead">
-      <div>
-        <div class="eyebrow" style="text-align:start">هدايا ومناسبات</div>
-        <h2 class="sec-title" style="text-align:start">لمة في الهدية</h2>
-        <p class="sec-sub" style="text-align:start">تغليف وهدايا للمناسبات، جاهزة تتقدّم من غير مجهود.</p><span class="note">بالشريطة والتاج</span>
-      </div>
-      <a class="pill" href="https://wa.me/966559654906">اطلب هدية</a>
-    </div>
-    <div class="grid2" style="grid-template-columns:minmax(0,520px);justify-content:center">
-      <article class="pcard"><div class="ph"><img decoding="async" src="img/l-gift.webp" alt="تغليف هدايا بشرايط وتاجات"><span class="tape" aria-hidden="true"></span></div><h3>هدية بتاج</h3><div class="price">السعر على واتساب</div><a class="btn" href="https://wa.me/966559654906">اطلب على واتساب</a></article>
-    </div>
-  </div>
-</section>
-
-<section class="since reveal" id="about">
-  <div class="card">
-    <p>لمة وورلد مشروع صغير: بنطبع على الملابس والأكواب، بنعمل مجسمات ثلاثية الأبعاد، وبنغلّف هدايا المناسبات..</p>
-    <div class="foot-note">مصنوع بإيد ولدينا ♥</div>
-  </div>
-</section>
-
-<section class="feat reveal">
-  <h2>بنشتغل على</h2>
-  <div class="chips"><b>ملابس<br>مطبوعة</b><b>أكواب</b><b>مجسمات<br>3D</b><b>هدايا<br>وتغليف</b><b>ملابس<br>مطبوعة</b><b>أكواب</b><b>مجسمات<br>3D</b><b>هدايا<br>وتغليف</b></div></div>
-</section>
-
-<footer id="faq">
+<section id="ideas">
   <div class="wrap">
-    <h3>روابط سريعة</h3>
-    <div class="fl">
-      <a href="#shop">المتجر</a><a href="#about">عن لمة</a><a href="#faq">أسئلة شائعة</a><a href="https://wa.me/966559654906">تواصل</a>
+    <div class="head">
+      <div class="eyebrow">Ideas</div>
+      <h2>أفكار أخرى للتخصيص</h2>
+      <p>تسعة اتجاهات للطباعة على الملابس، اختر الأقرب لذوقك أو ابعتلنا فكرتك.</p>
     </div>
-    <h3 style="margin-top:26px">اشترك وميفوتكش جديد لمة</h3>
-    <form class="sub" onsubmit="event.preventDefault();location.href='https://wa.me/966559654906'">
-      <input type="email" placeholder="بريدك الإلكتروني" aria-label="البريد الإلكتروني">
-      <button aria-label="اشترك"><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
-    </form>
-    <div class="fnote">© 2026 لمة وورلد · الطلبات على واتساب 055 965 4906 · الدفع عند الطلب</div>
+    <div class="ideas"><div class="idea"><span class="n">01</span><h3>تيشيرت شمس</h3><p>أبيض مع رسم صغير؛ فكرة للطباعة البسيطة على الصدر.</p></div><div class="idea"><span class="n">02</span><h3>خطوط الجبال</h3><p>تيشيرت أسود ورسمة خطية لعشاق التفاصيل الهادئة.</p></div><div class="idea"><span class="n">03</span><h3>هودي نباتي</h3><p>لون رملي ورسمة أوراق ناعمة؛ قابل لتطوير فكرتك.</p></div><div class="idea"><span class="n">04</span><h3>هندسة كحلية</h3><p>هودي كحلي بطابع هندسي متوازن.</p></div><div class="idea"><span class="n">05</span><h3>بولو بعلامتك</h3><p>اقتراح لبولو يحمل رمز فريقك أو مشروعك.</p></div><div class="idea"><span class="n">06</span><h3>نجمة بسيطة</h3><p>هودي بسحاب ولمسة ذهبية صغيرة.</p></div><div class="idea"><span class="n">07</span><h3>أقواس دافئة</h3><p>سويت شيرت فاتح مع طباعة فنية هندسية.</p></div><div class="idea"><span class="n">08</span><h3>موجة خطية</h3><p>تيشيرت رمادي برسمة مستوحاة من البحر.</p></div><div class="idea"><span class="n">09</span><h3>هلال هادئ</h3><p>هودي أخضر مع هلال صغير؛ فكرة شخصية أو موسمية.</p></div></div>
+  </div>
+</section>
+
+<section id="objects">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">3D</div>
+      <h2>إبداعات ثلاثية الأبعاد</h2>
+      <p>مجسّمات تراثية وقطع ديكور وتذكارات بطابعك. الصور تصوّرات توضيحية للإلهام، وليست صور أعمال منفّذة.</p>
+    </div>
+    <div class="objgrid">
+      <figure><img decoding="async" src="img/l-obj.webp" alt="قطعة ديكور مطبوعة ثلاثية الأبعاد"></figure>
+      <div><div class="objitem"><span class="n">01</span><h4>قطعة ديكور بإضاءة</h4><p>شكل أسطواني بتفاصيل نباتية وفتحات إضاءة دقيقة.</p></div><div class="objitem"><span class="n">02</span><h4>سطح مطبوع بالكامل</h4><p>الطبعة تلتف على القطعة كلها، مش على وش واحد بس.</p></div><div class="objitem"><span class="n">03</span><h4>قطعة تصلح كتذكار</h4><p>مناسبة للهدايا والديكور وتُطلب بمقاس أو لون مختلف.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="pieces">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Pieces</div>
+      <h2>أنواع القطع في الطلب</h2>
+      <p>للقطع الأخرى، أرسل صورتها أو تفاصيلها في الملاحظات لنراجع إمكانية التخصيص معك.</p>
+    </div>
+    <div class="pieces"><span>تيشيرت كلاسيك</span><span>تيشيرت أوفرسايز</span><span>هودي</span><span>بولو</span><span>قطعة أخرى</span></div>
+    <div class="cta-row"><a class="pill pill-solid" href="https://wa.me/966559654906" target="_blank" rel="noopener">اطلب من لمة</a></div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">How it works</div>
+      <h2>ثلاث خطوات. من غير لف ودوران.</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="n">01</span><h4>اختر ما تحتاجه</h4><p>نوع القطعة أو الخدمة، والكمية المناسبة لك.</p></div>
+      <div class="step"><span class="n">02</span><h4>شاركنا فكرتك</h4><p>تصميمك أو تفاصيل الفكرة والمقاسات المطلوبة.</p></div>
+      <div class="step"><span class="n">03</span><h4>راجع عرضك</h4><p>التوفّر والمواصفات والتكلفة ووقت التجهيز، قبل التأكيد.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="quote">
+      <div class="eyebrow">Lammah World</div>
+      <h2>نبدأها معًا.</h2>
+      <p>اكتب لنا ما تحتاجه، وسنرشدك لأفضل طريقة للطلب.</p>
+      <a class="pill pill-solid" href="https://wa.me/966559654906" target="_blank" rel="noopener">افتح واتساب</a>
+      <span class="phone">055 965 4906</span>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3.2 36.8 20 20 36.8 3.2 20Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.4 12.8v12.6h9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg><span>لمة وورلد</span></a>
+    <p>أفكار تجمعنا. وتفاصيل تعبّر عنك.</p>
+    <div class="foot-links"><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="how-to-order.html">طريقة الطلب</a><a href="faq.html">الأسئلة الشائعة</a><a href="shipping.html">الشحن</a><a href="returns.html">الاسترجاع</a><a href="terms.html">الشروط</a><a href="privacy.html">الخصوصية</a><a href="contact.html">تواصل</a></div>
+    <small>© 2026 لمة وورلد — جميع الحقوق محفوظة.</small>
   </div>
 </footer>
 
-<a class="fab" href="https://wa.me/966559654906">
-  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20z"/><path d="M8.6 7.6c-.3 1.7.7 3.9 2.1 5.3s3.6 2.4 5.3 2.1l.8-1.8-2.2-1.1-1 1c-.8-.4-1.7-1.2-2.2-2.1l1-1-1.1-2.2z"/></svg>
-  اطلب على واتساب
-</a>
-
-<script>
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
-</script>
+<a class="fab" href="https://wa.me/966559654906" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.2 15.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.2 8.2 0 0 1 12 3.8Zm-3.1 4c-.2 0-.5.1-.7.3-.3.3-.8.8-.8 1.9 0 1.1.8 2.2 1 2.4.1.2 1.6 2.5 3.9 3.4 1.9.8 2.3.6 2.7.6.4 0 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1 0-.1-.2-.2-.4-.3l-1.4-.7c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.7-1a6.4 6.4 0 0 1-1.2-1.5c-.1-.2 0-.3.1-.4l.4-.5c.1-.2.1-.3 0-.5l-.6-1.5c-.2-.4-.3-.4-.5-.4Z"/></svg></a>
 </body>
 </html>
