@@ -43,3 +43,6 @@
 - `px-gift-dusty.webp` — Pexels 10720839, kraft gift tag with a red ribbon, close crop.
 - `px-gift-pink.webp` — Pexels 35503492, not used (green sprig in frame).
 - Removed: px-tee (blue tee with a legible script print), px-gift-tag (gold cord read as a tassel), p-gift-ribbon (purple ribbon), px-gift (mint seal).
+
+## Band strip (Dec 16)
+- شريط «قطع تبقى معاك كل يوم» بقى: p-mug-stack، hero-tee، px-mug3، px-gift-bow. الـ px-tee2 (تيشيرت أزرق بطبعة حروف على علاقة) اتشال من الصفحة كلها، هو و px-tee نفس الصورة.
