@@ -30,3 +30,10 @@
 - `p-gift-linen.webp` — Elegant gift boxes on soft bedspread — https://www.pexels.com/photo/elegant-gift-boxes-on-soft-bedspread-29873587/
 
 - `img/hero-tee.webp` — Pexels #5674514 (free, commercial use, no attribution required). Source: https://images.pexels.com/photos/5674514/pexels-photo-5674514.jpeg — hero photo on /a/ and site root. Cropped to 1600x700.
+
+## Grid reselect (Dec 16)
+- `px-3d.webp` — Pexels 34602805, low-poly 3D-printed rabbit on wood, no machine, no brand. https://www.pexels.com/photo/34602805/
+- `px-gift-bow.webp` — Pexels 35449223, red gift with gold ribbon bow, warm close crop. https://www.pexels.com/photo/35449223/
+- `px-gift-tag.webp` — Pexels 34746252, kraft gift tag with gold cord on warm tan. https://www.pexels.com/photo/34746252/
+- `px-tee.webp` — printed blue tee on a hanger, used in the band strip and the clothes tile (replaces the rack shot).
+- Removed from the page: p-tees-row (rack), p-tee-worn2 (rejected model shot), px-mug2 (plain brown mug on wood), px-gift2 (green ribbon), p-gift-linen (green ribbon).
