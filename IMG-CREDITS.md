@@ -28,3 +28,5 @@
 - `p-gift-bed.webp` — Gift box with ribbon on bed — https://www.pexels.com/photo/gift-box-with-ribbon-on-bed-15380968/
 - `p-gift-ribbon.webp` — Festive wrapped gifts on soft fur background — https://www.pexels.com/photo/festive-wrapped-gifts-on-soft-fur-background-32188338/
 - `p-gift-linen.webp` — Elegant gift boxes on soft bedspread — https://www.pexels.com/photo/elegant-gift-boxes-on-soft-bedspread-29873587/
+
+- `img/hero-tee.webp` — Pexels #5674514 (free, commercial use, no attribution required). Source: https://images.pexels.com/photos/5674514/pexels-photo-5674514.jpeg — hero photo on /a/ and site root. Cropped to 1600x700.
