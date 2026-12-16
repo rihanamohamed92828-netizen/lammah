@@ -11,15 +11,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Playfair+Display:wght@500;700&family=Cairo:wght@700;900&display=swap" rel="stylesheet">
 <style>
   :root{
-    --cream:#fdf2c4;
-    --cream-2:#fffbe6;
+    --cream:#fdf7e6;
+    --cream-2:#fffdf4;
     --green:#e0247f;
     --green-2:#b8136a;
     --verm:#ff6fae;
     --verm-2:#8e1257;
     --kraft:#eea62c;
     --ink:#8e1257;
-    --ink-soft:#a8407c;
+    --ink-soft:#9a5b80;
     --rule:rgba(20,17,14,.16);
     --shadow:0 26px 50px -28px rgba(9,20,16,.65);
     --wrap:1200px;
@@ -268,48 +268,68 @@
   html[data-var="1"] .kicker span{color:#a3254e}
 
 
-  /* bright colour pass: fuchsia + light yellow + mustard + pink, cream as a touch */
-  body{background:var(--cream);color:var(--ink)}
-  .bar,.hero{background:var(--green);color:var(--cream)}
-  .bar nav{color:rgba(253,242,196,.9)}
-  .lang{color:var(--cream);border-color:rgba(253,242,196,.6)}
-  .lang:hover{background:var(--cream);color:var(--verm-2)}
-  .wa-mini{background:var(--verm-2);color:var(--cream);border-color:var(--cream)}
+
+  /* light-dominant pass: cream page, fuchsia and mustard as accents */
+  body{background:var(--cream);color:var(--verm-2)}
+  .bar{background:var(--cream);color:var(--verm-2);border-bottom:3px solid var(--verm-2)}
+  .bar nav{color:var(--verm-2)}
+  .bar nav a:hover{color:var(--green);border-color:var(--green)}
+  .brand svg{color:var(--verm-2)}
+  .lang{color:var(--verm-2);border-color:var(--verm-2)}
+  .lang:hover{background:var(--verm-2);color:var(--cream)}
+  .wa-mini{background:var(--verm-2);color:var(--cream);border-color:var(--verm-2)}
+  .hero{background:var(--cream);color:var(--verm-2)}
+  .hero h1{color:var(--verm-2)}
+  .hero h1 em{color:var(--green)}
+  .kicker i{background:var(--kraft)}
+  .kicker span{color:var(--verm-2)}
+  .hero p.lede{color:var(--ink-soft)}
+  .btn{background:var(--green);color:var(--cream);border-color:var(--verm-2);box-shadow:6px 6px 0 var(--kraft)}
+  .btn-ghost{background:var(--cream-2);color:var(--verm-2);border-color:var(--verm-2);box-shadow:6px 6px 0 rgba(142,18,87,.18)}
+  .hero-phone{color:var(--verm-2)}
+  .hero-media .frame{background:#fff;border-color:var(--verm-2)}
+  .stamp{border-color:var(--verm-2);color:var(--verm-2)}
+  .st-spark{color:var(--kraft)}
+  .sticker{color:var(--kraft)}
   .marquee{background:var(--kraft);color:var(--verm-2);border-color:var(--verm-2)}
   .checker{background:repeating-conic-gradient(var(--verm) 0 25%, var(--cream) 0 50%) 0 0/18px 18px}
-  .hero h1{color:var(--cream)}
-  .kicker i{background:var(--kraft)}
-  .kicker span{color:var(--cream)}
-  .btn{background:var(--verm-2);color:var(--cream);border-color:var(--verm-2);box-shadow:6px 6px 0 var(--kraft)}
-  .btn-ghost{background:var(--cream);color:var(--verm-2);border-color:var(--verm-2);box-shadow:6px 6px 0 rgba(253,242,196,.35)}
-  .hero-media .frame{background:var(--cream)}
-  .stamp{border-color:var(--cream)}
-  .st-spark{color:var(--kraft)}
   .sec{background:var(--cream)}
   .sec .head h2{color:var(--verm-2)}
   .sec .head p{color:var(--ink-soft)}
-  .card{background:var(--verm);color:var(--verm-2);border-color:var(--verm-2);box-shadow:10px 10px 0 var(--verm-2)}
-  .card h3,.card .go{color:var(--verm-2)}
-  .card p{color:#7d2a55}
-  .card figure{background:var(--cream-2)}
+  .head h2::after{background:var(--green)}
+  .head .latin{background:var(--kraft);color:var(--verm-2);border-color:var(--verm-2);box-shadow:4px 4px 0 var(--verm-2)}
+  .sticker-pill{background:var(--verm-2);color:var(--cream);border-color:var(--verm-2);box-shadow:4px 4px 0 var(--kraft)}
+  .card{background:var(--cream-2);color:var(--verm-2);border-color:var(--verm-2);box-shadow:10px 10px 0 var(--verm)}
+  .card h3{color:var(--verm-2)}
+  .card p{color:var(--ink-soft)}
+  .card .go{color:var(--verm-2)}
+  .card figure{background:#fff}
+  .card .idx{background:var(--verm-2);color:var(--cream)}
+  .tape{background:rgba(238,166,44,.55)}
   .custom-line{color:var(--verm-2)}
-  .custom-line a{color:var(--verm-2);border-bottom-color:rgba(142,18,87,.45)}
-  .head .latin{background:var(--kraft);color:var(--verm-2);border-color:var(--verm-2)}
-  .sticker-pill{background:var(--verm-2);color:var(--cream);border-color:var(--verm-2)}
-  .steps{background:var(--kraft);color:var(--verm-2)}
+  .custom-line a{color:var(--green);border-bottom-color:rgba(224,36,127,.5)}
+  .steps{background:var(--cream-2);color:var(--verm-2)}
   .steps .head h2{color:var(--verm-2)}
   .steps .head .latin{background:var(--verm-2);color:var(--cream)}
-  .step .n{color:var(--verm-2)}
-  .gal{background:var(--verm);color:var(--verm-2)}
+  .step .n{color:var(--green)}
+  .step p{color:var(--ink-soft)}
+  .gal{background:var(--cream);color:var(--verm-2)}
   .gal .head h2{color:var(--verm-2)}
   .gal .head .latin{background:var(--kraft);color:var(--verm-2)}
-  .shot{background:var(--cream-2);border-color:var(--verm-2);box-shadow:8px 8px 0 var(--verm-2)}
+  .shot{background:#fff;border-color:var(--verm-2);box-shadow:8px 8px 0 var(--verm)}
   .shot figcaption{color:var(--ink-soft)}
-  .cta{background:var(--verm);color:var(--verm-2);border-color:var(--verm-2)}
-  .cta .btn{background:var(--verm-2);color:var(--cream)}
-  footer{background:var(--green-2);color:rgba(253,242,196,.88)}
-  .foot .brand{color:var(--cream)}
-  .fab{background:var(--verm-2);color:var(--cream)}
+  .cta{background:var(--green);color:var(--cream);border-color:var(--verm-2)}
+  .cta .btn{background:var(--cream);color:var(--verm-2);border-color:var(--cream);box-shadow:6px 6px 0 var(--kraft)}
+  footer{background:var(--cream);color:var(--verm-2);border-top:3px solid var(--verm-2)}
+  .foot .brand{color:var(--verm-2)}
+  .foot-links a{color:var(--verm-2)}
+  .fab{background:var(--green);color:var(--cream)}
+
+  .hero::before{background:radial-gradient(circle,rgba(238,166,44,.22),rgba(238,166,44,0) 62%)}
+  .hero-media .frame{background:#fff}
+  .card figure{background:#fff}
+  .shot{background:#fff}
+  .card figure::after,.shot::after{opacity:.35}
 </style>
 </head>
 <body id="top">
