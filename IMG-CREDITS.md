@@ -37,3 +37,9 @@
 - `px-gift-tag.webp` — Pexels 34746252, kraft gift tag with gold cord on warm tan. https://www.pexels.com/photo/34746252/
 - `px-tee.webp` — printed blue tee on a hanger, used in the band strip and the clothes tile (replaces the rack shot).
 - Removed from the page: p-tees-row (rack), p-tee-worn2 (rejected model shot), px-mug2 (plain brown mug on wood), px-gift2 (green ribbon), p-gift-linen (green ribbon).
+
+## Fix round (Dec 16, later)
+- `px-3d.webp` — Pexels 9242925, a printed planetary gear set (abstract printed prototype, no character, no machine, no brand). Replaces the yellow low-poly figure, which read as a trademarked character.
+- `px-gift-dusty.webp` — Pexels 10720839, kraft gift tag with a red ribbon, close crop.
+- `px-gift-pink.webp` — Pexels 35503492, not used (green sprig in frame).
+- Removed: px-tee (blue tee with a legible script print), px-gift-tag (gold cord read as a tassel), p-gift-ribbon (purple ribbon), px-gift (mint seal).
